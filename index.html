@@ -1,474 +1,896 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sovereign Lending | Unsecured business loans for UK limited companies</title>
+<meta name="description" content="Sovereign Lending is a UK business finance broker helping limited companies find unsecured business loans from £5,000 to £500,000, including businesses with cash-flow pressure or imperfect credit.">
+<meta name="author" content="Sovereign Lending Ltd">
+<link rel="canonical" href="https://www.sovereignlending.co.uk/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sovereign Lending | Unsecured business loans for UK limited companies">
+<meta property="og:description" content="Free, no-obligation funding assessment for UK limited companies. One case manager from first call to funds.">
+<meta property="og:url" content="https://www.sovereignlending.co.uk/">
+<meta name="theme-color" content="#013024">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-10 -12 135 135%27%3E%3Crect x=%27-10%27 y=%27-12%27 width=%27135%27 height=%27135%27 rx=%2724%27 fill=%27%23013024%27/%3E%3Cg fill=%27%23A7EC4F%27%3E%3Cpath d=%27M7 91H104V97a6 6 0 0 1-6 6H13a6 6 0 0 1-6-6Z%27/%3E%3Cpath d=%27M13 85V71a6 6 0 0 1 6-6h11a6 6 0 0 1 6 6v14Z%27/%3E%3Cpath d=%27M44 85V58a6 6 0 0 1 6-6h10a6 6 0 0 1 6 6v27Z%27/%3E%3Cpath d=%27M75 85V45a6 6 0 0 1 6-6h10a6 6 0 0 1 6 6v40Z%27/%3E%3C/g%3E%3Cg fill=%27none%27 stroke=%27%23A7EC4F%27 stroke-width=%278%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M23 52 40 26 55 44 84 14%27/%3E%3Cpath d=%27M70 10H87V27%27/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  "name": "Sovereign Lending Ltd",
+  "url": "https://www.sovereignlending.co.uk/",
+  "telephone": "+447354007264",
+  "areaServed": "GB",
+  "foundingDate": "2020",
+  "openingHours": "Mo-Sa 09:00-17:00",
+  "description": "Business finance broker arranging unsecured business loans for UK limited companies."
+}
+</script>
+<style>
+:root{
+  --green:#013024;
+  --green-2:#0A4434;
+  --gold:#A7EC4F;
+  --gold-soft:#DCF7BC;
+  --paper:#F5F6F1;
+  --mint:#DDE9E1;
+  --ink:#121A16;
+  --muted:#4D5A53;
+  --line:#CBD6CF;
+  --error:#A3381F;
+  --white:#FFFFFF;
+  --display:"Bricolage Grotesque", "Arial Narrow", sans-serif;
+  --body:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:1180px;
+  --r-lg:22px; --r-md:12px; --r-sm:8px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:800}
+h2{font-size:clamp(2rem,4vw,3rem);font-weight:700}
+h3{font-size:1.3rem;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.measure{max-width:62ch}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 0 0 7px var(--green);border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--gold);color:var(--ink);padding:10px 16px;z-index:100;font-weight:700}
+.skip:focus{left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-  <head>
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 1rem/1 var(--body);padding:16px 24px;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:#B9F26C}
+.btn-ghost{border-color:currentColor;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-green{background:var(--green);color:var(--white)}
+.btn-green:hover{background:var(--green-2)}
+.btn svg{width:18px;height:18px}
 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="TemplateMo">
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+/* Top bar & nav */
+.topbar{background:var(--ink);color:#D5DED8;font-size:.875rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:40px}
+.topbar a{text-decoration:none;color:var(--white)}
+.topbar a:hover{text-decoration:underline}
+.topbar .links{display:flex;gap:20px}
+header.nav{position:sticky;top:0;z-index:50;background:var(--green);color:var(--white);border-bottom:1px solid rgba(255,255,255,.08)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--display);font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
+.coin{width:44px;height:42px;flex:none}
+.wordmark{font-family:"Montserrat",var(--body);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:1.05rem;line-height:1.1}
+.menu{display:flex;align-items:center;gap:28px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;font-weight:500;opacity:.88}
+.menu a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.menu .btn{opacity:1;padding:12px 20px}
+.burger{display:none;background:none;border:0;color:inherit;padding:8px;cursor:pointer}
+.burger svg{width:28px;height:28px}
 
-    <title>Sovereign Lending</title>
-    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+/* Hero */
+.hero{background:var(--green);color:var(--white);padding:88px 0 112px;position:relative;overflow:hidden;min-height:min(92vh,880px);display:flex;align-items:center}
+.hero > .wrap{width:100%}
+/* Moving background */
+.hero-media{position:absolute;inset:0;overflow:hidden;background:var(--green)}
+.hero-media canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-shade{position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(90deg,rgba(1,48,36,.7) 0%,rgba(1,48,36,.45) 40%,rgba(1,48,36,.1) 75%,rgba(1,48,36,.25) 100%),
+    linear-gradient(0deg,rgba(1,48,36,.6) 0%,rgba(1,48,36,0) 30%)}
+.motion-toggle{position:absolute;left:24px;bottom:20px;z-index:2;display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.35);color:var(--white);border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:8px 14px;font:500 .85rem var(--body);cursor:pointer;backdrop-filter:blur(6px)}
+.motion-toggle:hover{background:rgba(0,0,0,.55)}
+.motion-toggle svg{width:14px;height:14px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative;z-index:1}
+.hero h1{max-width:13ch}
+.hero .lede{font-size:1.2rem;color:#D3E2D9;margin:24px 0 32px;max-width:46ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;padding:0;list-style:none;color:#D3E2D9;font-size:.95rem}
+.hero .facts li{display:flex;align-items:center;gap:8px}
+.hero .facts svg{width:18px;height:18px;color:var(--gold)}
 
-    <!-- Bootstrap core CSS -->
-    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+/* Quote builder (the hero centrepiece) */
+.quote{background:var(--paper);color:var(--ink);border-radius:var(--r-lg);padding:32px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.quote h2{font-size:1.15rem;font-family:var(--body);font-weight:600;letter-spacing:0;color:var(--muted)}
+.amount{font-family:var(--display);font-weight:800;font-size:clamp(3rem,7vw,4.4rem);line-height:1;letter-spacing:-.03em;margin:6px 0 18px;color:var(--green);font-variant-numeric:tabular-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:10px;border-radius:99px;background:linear-gradient(to right,var(--gold) 0%,var(--gold) var(--fill,20%),var(--line) var(--fill,20%));outline-offset:6px;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:var(--green);border:5px solid var(--gold);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--green);border:5px solid var(--gold)}
+.range-ends{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);margin-top:8px}
+.field-label{font-weight:600;font-size:.95rem;margin:22px 0 10px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 .95rem var(--body);padding:9px 15px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--green)}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--white)}
+.result{margin-top:26px;padding-top:22px;border-top:1px dashed var(--line);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.result .big{grid-column:1/-1}
+.result dt{font-size:.9rem;color:var(--muted)}
+.result dd{margin:2px 0 0;font-family:var(--display);font-weight:700;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.result .big dd{font-size:2.3rem;color:var(--green)}
+.split{grid-column:1/-1;height:10px;border-radius:99px;background:var(--gold-soft);overflow:hidden;display:flex}
+.split span{background:var(--green);transition:width .3s}
+.split-key{grid-column:1/-1;display:flex;gap:18px;font-size:.85rem;color:var(--muted);margin-top:-6px}
+.split-key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.quote .btn{width:100%;margin-top:22px}
+.small-print{font-size:.8rem;color:var(--muted);margin-top:12px;line-height:1.5}
 
-    <!-- Additional CSS Files -->
-    <link rel="stylesheet" href="assets/css/fontawesome.css">
-    <link rel="stylesheet" href="assets/css/templatemo-finance-business.css">
-    <link rel="stylesheet" href="assets/css/owl.css">
-<!--
+/* Section scaffolding */
+section{padding:104px 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
+.sec-head p{color:var(--muted);font-size:1.1rem}
 
-Finance Business TemplateMo
+/* Trust strip */
+.strip{background:var(--white);border-bottom:1px solid var(--line);padding:0}
+.strip ul{list-style:none;margin:0;padding:28px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.strip li{display:flex;gap:14px;align-items:flex-start}
+.strip svg{width:30px;height:30px;flex:none;color:var(--green)}
+.strip b{display:block;font-weight:700}
+.strip span{font-size:.92rem;color:var(--muted)}
 
-https://templatemo.com/tm-545-finance-business
+/* Products tabs */
+.product{display:grid;grid-template-columns:1.35fr .9fr;gap:24px;align-items:start}
+.product .panel dl{grid-template-columns:repeat(4,1fr)}
+.needs{background:var(--green);color:var(--white);border-radius:var(--r-lg);padding:36px}
+.needs h3{font-size:1.5rem;margin-bottom:20px}
+.needs ul{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:16px}
+.needs li{display:flex;gap:12px;align-items:flex-start;color:#D3E2D9}
+.needs li b{color:var(--white);font-weight:600}
+.needs li svg{width:20px;height:20px;color:var(--gold);flex:none;margin-top:3px}
+.needs p{color:#D3E2D9;padding-top:18px;border-top:1px solid rgba(255,255,255,.14)}
+.needs-link{display:inline-block;margin-top:18px;color:var(--gold);font-weight:600}
+.panel{background:var(--white);border-radius:var(--r-lg);padding:40px;border:1px solid var(--line)}
+.panel h3{font-size:1.8rem;margin-bottom:14px}
+.panel p{color:var(--muted);max-width:60ch}
+.panel dl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
+.panel dt{font-size:.85rem;color:var(--muted)}
+.panel dd{margin:4px 0 0;font-weight:700;font-size:1.1rem}
+.panel ul{padding-left:20px;margin:0 0 28px;color:var(--ink)}
+.panel li{margin:6px 0}
 
--->
-  </head>
+/* Sectors */
+.sectors{background:var(--mint)}
+.sector-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+.sector-picks{display:flex;flex-wrap:wrap;gap:10px}
+.sector-picks .chip{font-size:1.05rem;padding:13px 20px;background:var(--paper)}
+.sector-picks .chip[aria-pressed=true]{background:var(--green);color:var(--white)}
+.sector-card{background:var(--green);color:var(--white);border-radius:var(--r-lg);padding:40px;min-height:320px}
+.sector-card h3{font-size:2rem;margin-bottom:10px}
+.sector-card p{color:#D3E2D9}
+.sector-card ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.sector-card li{display:flex;gap:12px;align-items:flex-start}
+.sector-card li svg{width:20px;height:20px;color:var(--gold);flex:none;margin-top:3px}
 
-  <body>
+/* Steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;position:relative}
+.steps li{padding:0 24px 0 0;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--gold);color:var(--ink);font:800 1.4rem var(--display);margin-bottom:22px;position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;top:26px;left:52px;right:0;height:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps h3{margin-bottom:8px}
+.steps p{color:var(--muted);font-size:.98rem}
+.steps .time{display:inline-block;margin-top:12px;font-size:.85rem;font-weight:600;color:var(--green);background:var(--mint);padding:4px 10px;border-radius:99px}
 
-    <!-- ***** Preloader Start ***** -->
-    <div id="preloader">
-        <div class="jumper">
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-    </div>  
-    <!-- ***** Preloader End ***** -->
+/* Eligibility checker */
+.check{background:var(--ink);color:var(--white)}
+.check .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.check .sec-intro p{color:#B9C6BE;margin-top:18px;font-size:1.1rem}
+.quiz{background:#1C2721;border-radius:var(--r-lg);padding:36px;min-height:360px}
+.progress{height:6px;background:#2E3B34;border-radius:99px;overflow:hidden;margin-bottom:28px}
+.progress span{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.q-count{font-size:.9rem;color:#9FB0A6}
+.q-title{font-family:var(--display);font-weight:700;font-size:1.7rem;margin:8px 0 22px;line-height:1.15}
+.answers{display:grid;gap:10px}
+.answer{font:500 1.05rem var(--body);text-align:left;padding:16px 20px;border-radius:var(--r-md);border:1.5px solid #3A4A41;background:transparent;color:var(--white);cursor:pointer}
+.answer:hover{border-color:var(--gold);background:rgba(167,236,79,.08)}
+.quiz-back{background:none;border:0;color:#9FB0A6;font:500 .95rem var(--body);margin-top:20px;cursor:pointer;padding:4px 0;text-decoration:underline}
+.verdict h3{font-size:1.9rem;margin:6px 0 14px}
+.verdict p{color:#C9D5CE}
+.verdict .badge{display:inline-block;font-weight:700;font-size:.9rem;padding:6px 12px;border-radius:99px}
+.badge.good{background:var(--gold);color:var(--ink)}
+.badge.maybe{background:#D9E6DE;color:var(--ink)}
+.badge.no{background:#E9CFC7;color:var(--ink)}
+.verdict .btn{margin-top:24px}
 
-    <!-- Header -->
-    <div class="sub-header">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-8 col-xs-12">
-            <ul class="left-info">
-              <li><a href="#"><i class="fa fa-clock-o"></i>Mon-Sat 09:00-17:00</a></li>
-              <li><a href="#"><i class="fa fa-phone"></i>07354 007264</a></li>
-            </ul>
-          </div>
-          <div class="col-md-4">
-            <ul class="right-icons">
-              <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-              <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-              <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-            </ul>
-          </div>
-        </div>
+/* Outcomes */
+.outcomes{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.outcome{background:var(--white);border-radius:var(--r-md);padding:28px;border-top:4px solid var(--gold)}
+.outcome .who{font-weight:700}
+.outcome .sector{font-size:.9rem;color:var(--muted);margin-bottom:14px}
+.outcome p{font-size:.98rem}
+.outcomes-note{margin-top:20px;font-size:.85rem;color:var(--muted)}
+
+/* FAQ */
+.faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:24px 48px 24px 0;font-weight:600;font-size:1.12rem;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:8px;top:50%;width:14px;height:14px;border-right:2.5px solid var(--green);border-bottom:2.5px solid var(--green);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+details p{padding:0 0 24px;color:var(--muted);max-width:64ch}
+
+/* Contact */
+.contact{background:var(--green);color:var(--white)}
+.contact .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px}
+.contact .intro p{color:#D3E2D9;margin-top:18px;font-size:1.1rem}
+.direct{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:14px}
+.direct a{display:flex;align-items:center;gap:14px;text-decoration:none;padding:16px 18px;border-radius:var(--r-md);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.direct a:hover{background:rgba(255,255,255,.12)}
+.direct svg{width:24px;height:24px;color:var(--gold);flex:none}
+.direct small{display:block;color:#B9CDC1;font-size:.85rem}
+form.callback{background:var(--paper);color:var(--ink);border-radius:var(--r-lg);padding:36px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form-grid .full{grid-column:1/-1}
+.f label{display:block;font-weight:600;font-size:.95rem;margin-bottom:6px}
+.f input,.f select,.f textarea{width:100%;font:400 1rem var(--body);padding:13px 14px;border:1.5px solid var(--line);border-radius:var(--r-sm);background:var(--white);color:var(--ink)}
+.f textarea{min-height:110px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 3px rgba(15,61,46,.18)}
+.f .hint{font-size:.82rem;color:var(--muted);margin-top:4px}
+.f .err{display:none;font-size:.85rem;color:var(--error);margin-top:5px;font-weight:500}
+.f.invalid input,.f.invalid select{border-color:var(--error)}
+.f.invalid .err{display:block}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;color:var(--muted)}
+.consent input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--green)}
+.consent a{color:var(--green);font-weight:600}
+form .btn{width:100%;margin-top:6px}
+.form-done{text-align:center;padding:40px 12px}
+.form-done svg{width:64px;height:64px;color:var(--green);margin:0 auto 18px}
+.form-done h3{font-size:1.8rem;margin-bottom:10px}
+.form-done p{color:var(--muted)}
+
+/* Footer */
+footer{background:var(--ink);color:#B9C6BE;padding:72px 0 120px;font-size:.95rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid #2A3530}
+footer h3{color:var(--white);font-family:var(--body);font-size:1rem;margin-bottom:14px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer a{text-decoration:none;color:#DCE5DF}
+footer a:hover{text-decoration:underline}
+footer button.linklike{background:none;border:0;padding:0;font:inherit;color:#DCE5DF;cursor:pointer}
+footer button.linklike:hover{text-decoration:underline}
+.legal{padding-top:28px;font-size:.85rem;line-height:1.6;display:grid;gap:10px;max-width:90ch}
+
+/* Mobile action bar */
+.actionbar{display:none}
+
+/* Privacy dialog */
+dialog{border:0;border-radius:var(--r-lg);padding:0;max-width:640px;width:calc(100% - 32px);color:var(--ink)}
+dialog::backdrop{background:rgba(10,20,15,.6)}
+.dlg{padding:36px;max-height:80vh;overflow:auto}
+.dlg h2{font-size:1.8rem;margin-bottom:16px}
+.dlg h3{font-size:1.05rem;margin:20px 0 6px;font-family:var(--body)}
+.dlg p,.dlg li{color:var(--muted);font-size:.95rem}
+.dlg .btn{margin-top:24px}
+
+/* Load moment: hero only */
+@media (prefers-reduced-motion:no-preference){
+  .hero h1,.hero .lede,.hero .ctas,.hero .facts{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero .lede{animation-delay:.08s}.hero .ctas{animation-delay:.16s}.hero .facts{animation-delay:.24s}
+  .quote{animation:rise .8s .12s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Responsive */
+@media (max-width:1020px){
+  .hero .wrap,.sector-grid,.check .wrap,.contact .wrap,.faq-wrap{grid-template-columns:1fr}
+  .sec-head{grid-template-columns:1fr;gap:16px}
+  .product{grid-template-columns:1fr}
+  .product .panel dl{grid-template-columns:1fr 1fr}
+        .strip ul{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:40px 0}
+  .steps li:nth-child(2)::after{display:none}
+  .outcomes{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  section{padding:72px 0}
+  .topbar .hours{display:none}
+  .burger{display:block}
+  .menu{display:none;position:absolute;top:72px;left:0;right:0;background:var(--green);flex-direction:column;align-items:stretch;padding:12px 24px 24px;gap:0;border-bottom:1px solid rgba(255,255,255,.12)}
+  .menu.open{display:flex}
+  .menu li a:not(.btn){display:block;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .menu .btn{margin-top:16px;width:100%}
+  .hero{padding:44px 0 64px}
+  .quote,.panel,.quiz,form.callback,.sector-card{padding:24px}
+  .form-grid{grid-template-columns:1fr}
+  .panel dl{grid-template-columns:1fr 1fr}
+  .strip ul,.outcomes,.foot-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:32px}
+  .steps li{padding:0 0 0 72px}
+  .steps li::before{position:absolute;left:0;top:0;margin:0}
+  .steps li::after{display:none}
+  .actionbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);border-top:1px solid #2A3530;padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+  .actionbar a{display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--white);text-decoration:none;font-size:.78rem;font-weight:600;padding:6px}
+  .actionbar svg{width:22px;height:22px;color:var(--gold)}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo-mark" viewBox="0 0 115 110"><g fill="#A7EC4F"><path d="M7 91H104V97a6 6 0 0 1-6 6H13a6 6 0 0 1-6-6Z"/><path d="M13 85V71a6 6 0 0 1 6-6h11a6 6 0 0 1 6 6v14Z"/><path d="M44 85V58a6 6 0 0 1 6-6h10a6 6 0 0 1 6 6v27Z"/><path d="M75 85V45a6 6 0 0 1 6-6h10a6 6 0 0 1 6 6v40Z"/></g><g fill="none" stroke="#A7EC4F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M23 52 40 26 55 44 84 14"/><path d="M70 10H87V27"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 005 5L15 12l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 000-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.7-1.2 2.1 2.1 0 00.2-1.2c-.1-.1-.3-.2-.5-.3z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 6l9 7 9-7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 21a8 8 0 0116 0"/></symbol>
+  <symbol id="i-net" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M11 7.2L6.2 15.8M13 7.2l4.8 8.6M7.5 18h9"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+</svg>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="hours">Open Monday to Saturday, 9am to 5pm</span>
+    <div class="links">
+      <a href="tel:+447354007264" data-ph>07354 007264</a>
+      <a href="#" data-wa>WhatsApp us</a>
+    </div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Sovereign Lending, back to top">
+      <svg class="coin" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <span class="wordmark">Sovereign Lending</span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="menu" id="menu">
+      <li><a href="#services">Loans</a></li>
+      <li><a href="#calculator">Calculator</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#faq">FAQs</a></li>
+      <li><a class="btn btn-gold" href="#contact">Request a callback</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO with live quote -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-media" aria-hidden="true">
+    <canvas id="heroCanvas"></canvas>
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <button class="motion-toggle" type="button" id="motionToggle" aria-pressed="false">
+    <svg viewBox="0 0 14 14" aria-hidden="true"><path fill="currentColor" d="M3 2h3v10H3zM8 2h3v10H8z"/></svg><span>Pause background</span>
+  </button>
+  <div class="wrap">
+    <div>
+      <h1 id="hero-title">Business funding, even when the bank said no.</h1>
+      <p class="lede">We help UK limited companies find unsecured loans from £5,000 to £500,000 through our panel of lenders. Cash-flow pressure, a tough trading year or imperfect credit doesn't have to end the conversation.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="#contact">Get a free assessment</a>
+        <a class="btn btn-ghost" href="#check">Check if you qualify</a>
       </div>
+      <ul class="facts">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Helping UK businesses since 2020</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>No property or personal assets as security</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Free and no obligation</li>
+      </ul>
     </div>
 
-    <header class="">
-      <nav class="navbar navbar-expand-lg">
-        <div class="container">
-          <a class="navbar-brand" href="index.html"><h2>Sovereign Lending</h2></a>
-          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarResponsive">
-            <ul class="navbar-nav ml-auto">
-              <li class="nav-item active">
-                <a class="nav-link" href="#top">Home
-                  <span class="sr-only">(current)</span>
-                </a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="services.html">Our Services</a>
-              </li>                          
-              <li class="nav-item">
-                <a class="nav-link" href="loan-calculator.html">Loan Calculator</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="contact.html">Contact Us</a>
-              </li>
-              <li class="nav-item">
+    <div class="quote" id="calculator" aria-labelledby="calc-title">
+      <h2 id="calc-title">How much does your business need?</h2>
+      <output class="amount" id="amountOut" for="amount" aria-live="polite">£50,000</output>
+      <label for="amount" class="sr">Loan amount</label>
+      <input type="range" id="amount" min="5000" max="500000" step="5000" value="50000">
+      <div class="range-ends"><span>£5k</span><span>£500k</span></div>
 
-              </li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-    </header>
-
-    <!-- Page Content -->
-    <!-- Banner Starts Here -->
-    <div class="main-banner header-text" id="top">
-        <div class="Modern-Slider">
-          <!-- Item -->
-          <div class="item item-1">
-            <div class="img-fill">
-                <div class="text-content">
-                  <h6>Financing the needs</h6>
-                  <h4>Of Small Businesses</h4>
-                  <p>At Sovereign Lending, we’ve supported UK business owners since 2020. Our CEO, a former small business owner, understands firsthand the challenges you face. In just the past year, we’ve reviewed millions in funding requests, helping many secure the finance they needed. Whether it’s cash flow issues, trading challenges, or poor credit, we focus on finding ways to say yes when it matters most</p>
-                  <a href="contact.html" class="filled-button">contact us</a>
-                </div>
-            </div>
-          </div>
-          <!-- // Item -->
-          <!-- Item -->
-          <div class="item item-2">
-            <div class="img-fill">
-                <div class="text-content">
-                  <h6>we are here to support you</h6>
-                  <h4>throughout the<br>process</h4>
-                  <p>We're here to support you every step of the way. From your initial application to securing your unsecured business loan, our team will guide you through the entire process, making it as smooth and straightforward as possible. You'll also have a dedicated case manager by your side the whole time, ensuring personalized support and consistent communication throughout your journey.</p>
-                  <a href="services.html" class="filled-button">our services</a>
-                </div>
-            </div>
-          </div>
-          <!-- // Item -->
-          <!-- Item -->
-          <div class="item item-3">
-            <div class="img-fill">
-                <div class="text-content">
-                  <h6>Why you should work with us</h6>
-                  <h4>Experts<br>&amp; Market Knowledge</h4>
-                  <p>With our deep expertise in business financing and access to a wide variety of trusted lenders, we’re equipped to find the best terms and funding options tailored to your unique needs. Whether you're looking for flexibility, speed, or competitive rates, we work diligently to match you with the right solution to help your business succeed.</p>
-                  <a href="about.html" class="filled-button">learn more</a>
-                </div>
-            </div>
-          </div>
-          <!-- // Item -->
-        </div>
-    </div>
-    <!-- Banner Ends Here -->
-
-    <div class="request-form">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-8">
-            <h4>Request a call back right now ?</h4>
-            <span>You’ll hear from one of our experts within 24 hours—guaranteed.</span>
-          </div>
-          <div class="col-md-4">
-            <a href="contact.html" class="border-button">Contact Us</a>
-          </div>
-        </div>
+      <span class="field-label" id="term-l">Repay over</span>
+      <div class="chips" role="group" aria-labelledby="term-l" id="terms">
+        <button class="chip" type="button" data-term="6" aria-pressed="false">6 months</button>
+        <button class="chip" type="button" data-term="12" aria-pressed="true">1 year</button>
+        <button class="chip" type="button" data-term="24" aria-pressed="false">2 years</button>
+        <button class="chip" type="button" data-term="36" aria-pressed="false">3 years</button>
+        <button class="chip" type="button" data-term="60" aria-pressed="false">5 years</button>
       </div>
-    </div>
 
-    <div class="services">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-            <div class="section-heading">
-              <h2>WHY USE US?</h2>
-              <span>"Powering Your Business Growth, One Loan at a Time!"</span>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="service-item">
-              <img src="assets/images/service_01.jpg" alt="">
-              <div class="down-content">
-                <h4>Experienced Professionals</h4>
-                <p>Our team of trained professionals is dedicated to securing your approval and guiding you through every step of the process. With expert knowledge and personalized support, we make securing funding seamless and stress-free, so you can focus on growing your business.</p>
-                <a href="" class="filled-button">Read More</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="service-item">
-              <img src="assets/images/service_02.jpg" alt="">
-              <div class="down-content">
-                <h4>Funding Partners</h4>
-                <p>Our extensive network of funding partners gives you access to a wide range of financing options. This broad connection ensures we can match your business with the best funding solutions, helping you secure the support you need to grow.</p>
-                <a href="" class="filled-button">Read More</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="service-item">
-              <img src="assets/images/service_03.jpg" alt="">
-              <div class="down-content">
-                <h4>No Obligation Quotation</h4>
-                <p>We offer a no-obligation funding assessment to help you explore how we can support your business in securing the right financing. This free, no-pressure evaluation gives you a clear picture of your funding options and how we can tailor a solution to meet your needs.</p>
-                <a href="" class="filled-button">Read More</a>
-              </div>
-            </div>
-          </div>
-        </div>
+      <span class="field-label" id="credit-l">Your credit history</span>
+      <div class="chips" role="group" aria-labelledby="credit-l" id="credit">
+        <button class="chip" type="button" data-rate="9.9" aria-pressed="false">Strong</button>
+        <button class="chip" type="button" data-rate="16.9" aria-pressed="true">Average</button>
+        <button class="chip" type="button" data-rate="27.9" aria-pressed="false">Some missed payments</button>
       </div>
-    </div>
 
-    <div class="fun-facts">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-6">
-            <div class="left-content">
-              <span>What Makes Us Unique?</span>
-              <h2>Unlock your <em>business potential</em></h2>
-              <p>What makes us unique is our innovative use of technology to simplify the funding process. Our advanced platform quickly assesses your business's financial health and connects you with the best funding options in real-time. This automated system streamlines the process, saving you time and allowing you to focus on growing your busine 
-              <br><br>Along with cutting-edge technology, our personalized approach sets us apart. We understand that each business is unique, so our team takes the time to offer tailored guidance and expert support. This combination of tech and personal service helps ensure you get the best funding solutions for your specific needs.</p>
-              <a href="" class="filled-button">Read More</a>
-            </div>
-          </div>
-          <div class="col-md-6 align-self-center">
-            <div class="row">
-              <div class="col-md-6">
-                <div class="count-area-content">
-                  <div class="count-title">4X Likely To Get Approved</div>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="count-area-content">
-                  <div class="count-title">Funding Products For Buisness</div>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="count-area-content">
-                  <div class="count-title">Supported 5000 Businesses</div>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="count-area-content">
-                  <div class="count-title">First Class Customer Service</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+      <dl class="result" aria-live="polite">
+        <div class="big"><dt>Estimated monthly repayment</dt><dd id="monthly">£0</dd></div>
+        <div><dt>Total to repay</dt><dd id="total">£0</dd></div>
+        <div><dt>Cost of borrowing</dt><dd id="cost">£0</dd></div>
+        <div class="split" aria-hidden="true"><span id="splitBar"></span></div>
+        <div class="split-key" aria-hidden="true"><span><i style="background:var(--green)"></i>Amount borrowed</span><span><i style="background:var(--gold-soft)"></i>Interest</span></div>
+      </dl>
+      <a class="btn btn-green" href="#contact" id="useQuote">Ask about this amount</a>
+      <p class="small-print">Illustration only, using a representative annual rate of <span id="rateOut">16.9%</span>. Your actual rate depends on the lender and your business. This is not an offer of finance.</p>
     </div>
+  </div>
+</section>
 
-    <div class="more-info">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-            <div class="more-info-content">
-              <div class="row">
-                <div class="col-md-6">
-                  <div class="left-image">
-                    <img src="assets/images/more-info.jpg" alt="">
-                  </div>
-                </div>
-                <div class="col-md-6 align-self-center">
-                  <div class="right-content">
-                    <span>Who we are</span>
-                    <h2>Get to know about <em>our company</em></h2>
-                    <p>At Sovereign Lending, we are committed to helping small businesses secure the funding they need to grow and succeed. Our mission is to empower entrepreneurs by connecting them with a wide range of financing options that are tailored to their unique needs. With years of experience and an extensive network of trusted funding partners, we simplify the loan process, making it faster, easier, and stress-free.</p>
-                    <a href="#" class="filled-button">Read More</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+<!-- TRUST STRIP -->
+<div class="strip" role="region" aria-label="Why use Sovereign Lending">
+  <div class="wrap">
+    <ul>
+      <li><svg aria-hidden="true"><use href="#i-person"/></svg><div><b>One case manager</b><span>The same person from first call to funds landing.</span></div></li>
+      <li><svg aria-hidden="true"><use href="#i-net"/></svg><div><b>A panel of trusted lenders</b><span>We match your application to the lenders most likely to say yes.</span></div></li>
+      <li><svg aria-hidden="true"><use href="#i-shield"/></svg><div><b>Free assessment</b><span>No obligation to go ahead with any offer.</span></div></li>
+      <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><b>Callback within 24 hours</b><span>On working days, Monday to Saturday.</span></div></li>
+    </ul>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" aria-labelledby="svc-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="svc-title">One thing, done properly: unsecured business loans</h2>
+      <p>Banks look backwards at your accounts. Our lenders look at your recent bank statements and how you're trading now, so a slow quarter doesn't automatically mean a no.</p>
+    </div>
+    <div class="product">
+      <div class="panel">
+        <h3>Unsecured business loans</h3>
+        <p>A lump sum paid straight into your business account, repaid in fixed monthly instalments. You don't put up your home, property or equipment as security, though most lenders ask directors for a personal guarantee.</p>
+        <dl>
+          <div><dt>Borrow</dt><dd>£5,000 to £500,000</dd></div>
+          <div><dt>Repay over</dt><dd>3 months to 5 years</dd></div>
+          <div><dt>Repayments</dt><dd>Fixed, monthly</dd></div>
+          <div><dt>Security</dt><dd>No assets needed</dd></div>
+        </dl>
+        <ul>
+          <li>Use the money for any business purpose: stock, wages, equipment, a tax bill or growth</li>
+          <li>Fixed repayments, so you know exactly what goes out each month</li>
+          <li>Options for businesses with a tough trading year or imperfect credit</li>
+          <li>Short terms for a quick cash-flow fix, longer terms to keep repayments low</li>
+        </ul>
+        <a class="btn btn-green" href="#contact" data-product="Unsecured business loan">Ask about a business loan</a>
       </div>
+      <aside class="needs" aria-labelledby="needs-title">
+        <h3 id="needs-title">What you'll need to apply</h3>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>A UK limited company</b> or other incorporated business</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Recent business bank statements</b>, usually the last 3 to 6 months</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Basic company details</b>, such as your company number and directors</span></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Photo ID</b> for the directors</span></li>
+        </ul>
+        <p>No business plan, no forecasts and no property needed.</p>
+        <a href="#check" class="needs-link">Check if you qualify</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section class="sectors" aria-labelledby="sec-title">
+  <div class="wrap sector-grid">
+    <div>
+      <h2 id="sec-title">What do businesses like yours use funding for?</h2>
+      <p class="measure" style="color:var(--muted);margin:18px 0 28px;font-size:1.1rem">Pick your industry to see the reasons owners in your sector most often come to us.</p>
+      <div class="sector-picks" role="group" aria-label="Choose your industry" id="sectorPicks"></div>
+    </div>
+    <div class="sector-card" aria-live="polite" id="sectorCard"></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="how-title">From first call to funds in four steps</h2>
+      <p>You deal with one case manager throughout. We do the lender legwork so you can keep running your business.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Tell us what you need</h3><p>Request a callback or message us on WhatsApp. A short chat covers your business, how much you need and why.</p><span class="time">10 minutes</span></li>
+      <li><h3>Send your documents</h3><p>Usually your last few months of business bank statements and basic company details. No business plan needed.</p><span class="time">Same day</span></li>
+      <li><h3>We find your best match</h3><p>Your case manager places your application with the lenders on our panel most likely to approve it.</p><span class="time">1 to 3 days</span></li>
+      <li><h3>Choose an offer and get funded</h3><p>Compare the offers, ask questions and only go ahead if you're happy. Funds go straight to your business account.</p><span class="time">Your decision</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ELIGIBILITY -->
+<section class="check" id="check" aria-labelledby="check-title">
+  <div class="wrap">
+    <div class="sec-intro">
+      <h2 id="check-title">Could your business qualify?</h2>
+      <p>Answer four quick questions for an instant indication. It won't affect your credit score and we don't store your answers unless you send them to us.</p>
+    </div>
+    <div class="quiz" id="quiz" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- OUTCOMES -->
+<section id="results" aria-labelledby="out-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="out-title">Businesses we've helped</h2>
+      <p>A few recent outcomes from directors who came to us after struggling to get funding elsewhere.</p>
+    </div>
+    <div class="outcomes">
+      <article class="outcome"><div class="who">George W.</div><div class="sector">Building contractor</div><p>Funding arrived quickly enough to keep the business trading and avoid liquidation.</p></article>
+      <article class="outcome"><div class="who">John S.</div><div class="sector">Technology company</div><p>Matched with finance that let the company pursue growth plans it didn't have the capital for.</p></article>
+      <article class="outcome"><div class="who">John M.</div><div class="sector">Small business owner</div><p>Fast funding prevented the business from closing during a cash-flow crisis.</p></article>
+      <article class="outcome"><div class="who">James C.</div><div class="sector">Furniture supplier</div><p>Funding helped open a new location, with a smooth process from start to finish.</p></article>
+    </div>
+    <p class="outcomes-note">Every application is assessed individually by the lender. Past outcomes don't guarantee approval.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:var(--white)" aria-labelledby="faq-title">
+  <div class="wrap faq-wrap">
+    <div>
+      <h2 id="faq-title">Questions owners ask us</h2>
+      <p style="color:var(--muted);margin-top:18px;font-size:1.1rem">Can't see yours? <a href="#" data-wa style="color:var(--green);font-weight:600">Ask us on WhatsApp</a>.</p>
+    </div>
+    <div>
+      <details><summary>Do you work with sole traders?</summary><p>No. We only work with limited companies and other incorporated businesses. If you're a sole trader or partnership, we're not the right fit, as that type of lending is regulated differently.</p></details>
+      <details><summary>Are you a lender?</summary><p>No, we're a broker. We don't lend money ourselves. We work with a panel of lenders and find the ones most suited to your business, then manage the application for you.</p></details>
+      <details><summary>Can I get a loan with bad credit?</summary><p>Often, yes. Several lenders on our panel look mainly at how your business is trading now, using your bank statements, rather than relying only on credit scores. We'll be honest with you about your chances before you apply.</p></details>
+      <details><summary>Will asking you affect my credit score?</summary><p>A conversation with us and the eligibility check on this page don't affect your credit file. Lenders may run a search when you formally apply, and we'll tell you before that happens.</p></details>
+      <details><summary>Do I need to put up security?</summary><p>Unsecured loans don't need property or assets as security. Most lenders will ask company directors for a personal guarantee, and your case manager will explain what that means before you sign anything.</p></details>
+      <details><summary>How quickly can I get the money?</summary><p>It depends on the lender and how quickly we receive your documents. Some loans can be arranged within days. Your case manager will give you a realistic timeline on the first call.</p></details>
+      <details><summary>Do you charge a fee?</summary><p>The assessment is free and there's no obligation to accept any offer. If a fee applies to your deal, we'll tell you exactly what it is, in writing, before you go ahead.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact" aria-labelledby="ct-title">
+  <div class="wrap">
+    <div class="intro">
+      <h2 id="ct-title">Request a free callback</h2>
+      <p>Tell us a little about your business and a case manager will call you back within 24 hours on working days.</p>
+      <ul class="direct">
+        <li><a href="tel:+447354007264"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Call us</small>07354 007264</span></a></li>
+        <li><a href="#" data-wa><svg aria-hidden="true"><use href="#i-wa"/></svg><span><small>Message us</small>WhatsApp</span></a></li>
+        <li><a href="#" data-mail><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>Email us</small><span data-mail-text></span></span></a></li>
+      </ul>
     </div>
 
-    <div class="testimonials">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-            <div class="section-heading">
-              <h2>What they say <em>about us</em></h2>
-              <span>testimonials from our greatest clients</span>
-            </div>
-          </div>
-          <div class="col-md-12">
-            <div class="owl-testimonials owl-carousel">
-              
-              <div class="testimonial-item">
-                <div class="inner-content">
-                  <h4>George Walker</h4>
-                  <span>Building Contractor</span>
-                  <p>"Sovereign Lending saved our business from liquidation by quickly securing the funding we needed. Their expertise and fast action helped us stay afloat and get back on track. We’re beyond grateful for their support."</p>
-                </div>
-          
-              </div>
-              
-              <div class="testimonial-item">
-                <div class="inner-content">
-                  <h4>John Smith</h4>
-                  <span>Tech Company</span>
-                  <p>"Sovereign Lending helped us secure the funding needed to grow our business. We had big goals but lacked the capital to achieve them. Their team made the process easy, connecting us with the right financing to turn our vision into reality."</p>
-                </div>
-                
-              </div>
-              
-              <div class="testimonial-item">
-                <div class="inner-content">
-                  <h4>John Mitchell</h4>
-                  <span>Small Business Owner</span>
-                  <p>"Sovereign Lending saved our business from closure by quickly securing the funding we needed. Their fast action and expertise helped us get back on track, and we’re incredibly grateful for their support."</p>
-                </div>
-              
-              </div>
-              
-              <div class="testimonial-item">
-                <div class="inner-content">
-                  <h4>James Carter</h4>
-                  <span>Funiture Supplier</span>
-                  <p>"Sovereign Lending helped us secure the funding we needed to open a new location. Their expertise and quick action made the entire process smooth and hassle-free. We’re excited for this new chapter and grateful for their support."</p>
-                </div>
-           
-              </div>
-              
-            </div>
-          </div>
-        </div>
+    <form class="callback" id="callback" novalidate>
+      <div class="form-grid">
+        <div class="f"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required><div class="err">Enter your name.</div></div>
+        <div class="f"><label for="company">Company name</label><input id="company" name="company" autocomplete="organization" required><div class="err">Enter your company name.</div></div>
+        <div class="f"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required><div class="err">Enter a UK phone number, for example 07700 900123.</div></div>
+        <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><div class="err">Enter an email address like name@company.co.uk.</div></div>
+        <div class="f"><label for="need">Amount needed</label><select id="need" name="amount" required>
+          <option value="">Choose an amount</option><option>£5,000 to £25,000</option><option>£25,000 to £50,000</option><option>£50,000 to £100,000</option><option>£100,000 to £250,000</option><option>£250,000 to £500,000</option></select><div class="err">Choose how much you need.</div></div>
+        <div class="f"><label for="trading">Time trading</label><select id="trading" name="trading" required>
+          <option value="">Choose one</option><option>Less than 6 months</option><option>6 to 12 months</option><option>1 to 2 years</option><option>Over 2 years</option></select><div class="err">Choose how long you've been trading.</div></div>
+        <div class="f full"><label for="msg">What's the funding for? <span style="font-weight:400;color:var(--muted)">(optional)</span></label><textarea id="msg" name="message"></textarea></div>
+        <div class="f full"><label class="consent"><input type="checkbox" id="consent" required><span>I agree to Sovereign Lending contacting me about my enquiry and processing my details as set out in the <a href="#" data-privacy>privacy notice</a>.</span></label><div class="err">Tick the box so we can contact you.</div></div>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <div class="full"><button class="btn btn-gold" type="submit">Request my callback</button></div>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" style="color:var(--white);margin-bottom:16px">
+          <svg class="coin" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <span class="wordmark">Sovereign Lending</span>
+        </a>
+        <p style="max-width:38ch">Helping UK limited companies find the funding they need since 2020.</p>
+      </div>
+      <div>
+        <h3>On this page</h3>
+        <ul><li><a href="#services">Business loans</a></li><li><a href="#calculator">Loan calculator</a></li><li><a href="#how">How it works</a></li><li><a href="#check">Eligibility check</a></li><li><a href="#faq">FAQs</a></li></ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul><li><a href="tel:+447354007264">07354 007264</a></li><li><a href="#" data-wa>WhatsApp</a></li><li><a href="#" data-mail><span data-mail-text></span></a></li><li>Monday to Saturday, 9am to 5pm</li><li><button class="linklike" type="button" data-privacy>Privacy notice</button></li></ul>
       </div>
     </div>
-
-    <div class="callback-form">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-            <div class="section-heading">
-              <h2>Request a <em>call back</em></h2>
-              <span></span>
-            </div>
-          </div>
-          <div class="col-md-12">
-            <div class="contact-form">
-              <form id="contact" action="https://formspree.io/f/xojzqgbl" method="POST">
-                <div class="row">
-                  <div class="col-lg-4 col-md-12 col-sm-12">
-                    <fieldset>
-                      <input name="name" type="text" class="form-control" id="name" placeholder="Full Name" required="">
-                    </fieldset>
-                  </div>
-                  <div class="col-lg-4 col-md-12 col-sm-12">
-                    <fieldset>
-                      <input name="phone" type="tel" class="form-control" id="phone" pattern="^(\+44|0)[1-9]\d{8,10}$" placeholder="Phone Number" required="">
-                    </fieldset>
-                  </div>
-                  <div class="col-lg-4 col-md-12 col-sm-12">
-                    <fieldset>
-                      <input name="subject" type="text" class="form-control" id="subject" placeholder="Subject" required="">
-                    </fieldset>
-                  </div>
-                  <div class="col-lg-12">
-                    <fieldset>
-                      <textarea name="message" rows="6" class="form-control" id="message" placeholder="Your Message" required=""></textarea>
-                    </fieldset>
-                  </div>
-                  <div class="col-lg-12">
-                    <fieldset>
-                      <button type="submit" id="form-submit" class="border-button">Send Message</button>
-                    </fieldset>
-                  </div>
-                </div>
-              </form>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div class="legal">
+      <p>Sovereign Lending Ltd is a credit broker, not a lender. We introduce limited companies and other incorporated businesses to third-party lenders. We do not arrange finance for sole traders, partnerships or consumers.</p>
+      <p>Commercial lending to limited companies is not regulated by the Financial Conduct Authority. Finance is subject to status and the lender's criteria. Directors may be asked to provide a personal guarantee.</p>
+      <p id="regLine"></p>
+      <p>© <span id="yr"></span> Sovereign Lending Ltd. All rights reserved.</p>
     </div>
+  </div>
+</footer>
 
-    <div class="partners">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-            <div class="owl-partners owl-carousel">
-              </div>
-              
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+<nav class="actionbar" aria-label="Quick contact">
+  <a href="tel:+447354007264"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a href="#" data-wa><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+  <a href="#contact"><svg aria-hidden="true"><use href="#i-calc"/></svg>Callback</a>
+</nav>
 
+<dialog id="privacy" aria-labelledby="pv-title">
+  <div class="dlg">
+    <h2 id="pv-title">Privacy notice</h2>
+    <p>Sovereign Lending Ltd is the data controller for the personal information you give us through this website.</p>
+    <h3>What we collect</h3>
+    <p>Your name, company name, phone number, email address and the details you share about your funding needs.</p>
+    <h3>Why we use it</h3>
+    <p>To respond to your enquiry, assess which lenders may suit your business and, with your agreement, pass your details to those lenders. Our lawful basis is your consent and our legitimate interest in responding to business enquiries.</p>
+    <h3>Who we share it with</h3>
+    <p>Only lenders and finance partners relevant to your application, and service providers who help us run our business. We never sell your data.</p>
+    <h3>How long we keep it</h3>
+    <p>Enquiries that don't go ahead are deleted after 12 months. Records of completed applications are kept as long as the law requires.</p>
+    <h3>Your rights</h3>
+    <p>You can ask to see, correct or delete your information, or withdraw consent, by emailing <span data-mail-text></span>. You can also complain to the Information Commissioner's Office at ico.org.uk.</p>
+    <button class="btn btn-green" type="button" id="closePrivacy">Close</button>
+  </div>
+</dialog>
 
-    <!-- Footer Starts Here -->
-    <footer>
-      <div class="container">
-        <div class="row">
-          <div class="col-md-3 footer-item">
-            <h4>Sovereign Lending</h4>
-            <p>Sovereign Lending works only with Limited Companies and Incorporated Businesses, and is not regulated by the Financial Conduct Authority.</p>
-            <ul class="social-icons">
-              <li><a rel="nofollow" href="https://fb.com/templatemo" target="_blank"><i class="fa fa-facebook"></i></a></li>
-              <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-              <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-            </ul>
-          </div>
-          <div class="col-md-3 footer-item">
-            <h4>Useful Links</h4>
-            <ul class="menu-list">
-              <li><a href="#">info@sovereignnetwork.co.uk</a></li>
-              <li><a href="#">+447354007264</a></li>
-            </ul>
-          </div>
-          <div class="col-md-3 footer-item">
-            <h4>Additional Pages</h4>
-            <ul class="menu-list">
-              <li><a href="#">About Us</a></li>
-              <li><a href="#">How We Work</a></li>
-              <li><a href="#">Quick Support</a></li>
-              <li><a href="#">Contact Us</a></li>
-              <li><a href="#">Privacy Policy</a></li>
-            </ul>
-          </div>
-          <div class="col-md-3 footer-item last-item">
-            <h4>Contact Us</h4>
-            <div class="contact-form">
-              <form id="contact footer-contact" action="https://formspree.io/f/xojzqgbl" method="POST">
-                <div class="row">
-                  <div class="col-lg-12 col-md-12 col-sm-12">
-                    <fieldset>
-                      <input name="name" type="text" class="form-control" id="name" placeholder="Full Name" required="">
-                    </fieldset>
-                  </div>
-                  <div class="col-lg-12 col-md-12 col-sm-12">
-                    <fieldset>
-                      <input name="phone" type="tel" class="form-control" id="phone" pattern="^(\+44|0)[1-9]\d{8,10}$" placeholder="Phone Number"="">
-                    </fieldset>
-                  </div>
-                  <div class="col-lg-12">
-                    <fieldset>
-                      <textarea name="message" rows="6" class="form-control" id="message" placeholder="Your Message" required=""></textarea>
-                    </fieldset>
-                  </div>
-                  <div class="col-lg-12">
-                    <fieldset>
-                      <button type="submit" id="form-submit" class="filled-button">Send Message</button>
-                    </fieldset>
-                  </div>
-                </div>
-              </form>
-            </div>
-          </div>
-        </div>
-      </div>
-    </footer>
-    
-    <div class="sub-footer">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-            <p>Copyright &copy; Sovereign Lending Ltd.
-            
-</a></p>
-          </div>
-        </div>
-      </div>
-    </div>
+<script>
+/* ===== Site settings: edit these ===== */
+const SITE = {
+  phoneIntl: "447354007264",
+  email: "info@sovereignnetwork.co.uk",      // change to an @sovereignlending.co.uk address once that mailbox exists
+  formEndpoint: "",                           // paste a Formspree/Getform URL to receive form submissions by email; empty = sends via WhatsApp
+  companyNumber: "",                          // Companies House number, e.g. "12345678"
+  registeredOffice: ""                        // registered office address
+};
+/* ==================================== */
 
-    <!-- Bootstrap core JavaScript -->
-    <script src="vendor/jquery/jquery.min.js"></script>
-    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const gbp = n => "£" + Math.round(n).toLocaleString("en-GB");
+const waLink = text => `https://wa.me/${SITE.phoneIntl}?text=${encodeURIComponent(text)}`;
 
-    <!-- Additional Scripts -->
-    <script src="assets/js/custom.js"></script>
-    <script src="assets/js/owl.js"></script>
-    <script src="assets/js/slick.js"></script>
-    <script src="assets/js/accordions.js"></script>
+// Contact wiring
+$$("[data-wa]").forEach(a => { a.href = waLink("Hi Sovereign Lending, I'd like to talk about funding for my business."); a.target = "_blank"; a.rel = "noopener"; });
+$$("[data-mail]").forEach(a => a.href = "mailto:" + SITE.email);
+$$("[data-mail-text]").forEach(s => s.textContent = SITE.email);
+$("#yr").textContent = new Date().getFullYear();
+const reg = [SITE.companyNumber && `Registered in England and Wales, company number ${SITE.companyNumber}.`, SITE.registeredOffice && `Registered office: ${SITE.registeredOffice}.`].filter(Boolean).join(" ");
+reg ? $("#regLine").textContent = reg : $("#regLine").remove();
 
-    <script language = "text/Javascript"> 
-      cleared[0] = cleared[1] = cleared[2] = 0; //set a cleared flag for each field
-      function clearField(t){                   //declaring the array outside of the
-      if(! cleared[t.id]){                      // function makes it static and global
-          cleared[t.id] = 1;  // you could use true and false, but that's more typing
-          t.value='';         // with more chance of typos
-          t.style.color='#fff';
-          }
-      }
-    </script>
+// Hero moving background
+(() => {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const canvas = $("#heroCanvas"), toggle = $("#motionToggle");
+  const ctx = canvas.getContext("2d");
+  let paused = reduce, raf = 0, t = 0;
 
-  </body>
+  // Animated background: slow drifting light in the brand colours
+  const orbs = Array.from({ length: 9 }, (_, i) => ({
+    x: Math.random(), y: Math.random(), r: 0.18 + Math.random() * 0.22,
+    sx: (Math.random() - .5) * .00012, sy: (Math.random() - .5) * .00009,
+    c: i % 3 === 0 ? [167, 236, 79] : i % 3 === 1 ? [20, 110, 80] : [10, 70, 52], a: .22 + Math.random() * .2
+  }));
+  const motes = Array.from({ length: 70 }, () => ({ x: Math.random(), y: Math.random(), s: .4 + Math.random() * 1.6, v: .00008 + Math.random() * .00022, a: .15 + Math.random() * .5 }));
+  function size(){ const d = Math.min(devicePixelRatio || 1, 2); canvas.width = canvas.clientWidth * d; canvas.height = canvas.clientHeight * d; }
+  function draw(){
+    const W = canvas.width, H = canvas.height, M = Math.max(W, H);
+    ctx.fillStyle = "#013024"; ctx.fillRect(0, 0, W, H);
+    ctx.globalCompositeOperation = "lighter";
+    for (const o of orbs){
+      o.x += o.sx; o.y += o.sy;
+      if (o.x < -.2 || o.x > 1.2) o.sx *= -1; if (o.y < -.2 || o.y > 1.2) o.sy *= -1;
+      const px = o.x * W, py = o.y * H, pr = o.r * M * (1 + .06 * Math.sin(t * .0006 + o.r * 20));
+      const g = ctx.createRadialGradient(px, py, 0, px, py, pr);
+      g.addColorStop(0, `rgba(${o.c},${o.a})`); g.addColorStop(1, `rgba(${o.c},0)`);
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(px, py, pr, 0, Math.PI * 2); ctx.fill();
+    }
+    for (const m of motes){
+      m.y -= m.v; if (m.y < -.02){ m.y = 1.02; m.x = Math.random(); }
+      ctx.fillStyle = `rgba(220,247,188,${m.a * (.6 + .4 * Math.sin(t * .002 + m.x * 30))})`;
+      ctx.beginPath(); ctx.arc(m.x * W + Math.sin(t * .0005 + m.y * 8) * 12, m.y * H, m.s * (W / canvas.clientWidth), 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalCompositeOperation = "source-over";
+  }
+  function loop(){ t += 16; draw(); raf = requestAnimationFrame(loop); }
+  function startCanvas(){ cancelAnimationFrame(raf); if (paused) draw(); else loop(); }
+
+  addEventListener("resize", () => { size(); if (paused) draw(); });
+  size(); startCanvas();
+
+  function setPaused(p){
+    paused = p;
+    toggle.setAttribute("aria-pressed", p);
+    toggle.querySelector("span").textContent = p ? "Play background" : "Pause background";
+    toggle.querySelector("svg").innerHTML = p ? '<path fill="currentColor" d="M3 1.5l9 5.5-9 5.5z"/>' : '<path fill="currentColor" d="M3 2h3v10H3zM8 2h3v10H8z"/>';
+    startCanvas();
+  }
+  toggle.addEventListener("click", () => setPaused(!paused));
+  if (reduce) setPaused(true);
+  // Save battery: stop when the hero is off screen
+  new IntersectionObserver(([e]) => {
+    if (paused) return;
+    e.isIntersecting ? startCanvas() : cancelAnimationFrame(raf);
+  }).observe($(".hero"));
+})();
+
+// Mobile menu
+const burger = $(".burger"), menu = $("#menu");
+burger.addEventListener("click", () => { const o = menu.classList.toggle("open"); burger.setAttribute("aria-expanded", o); burger.setAttribute("aria-label", o ? "Close menu" : "Open menu"); });
+$$("#menu a").forEach(a => a.addEventListener("click", () => { menu.classList.remove("open"); burger.setAttribute("aria-expanded", false); }));
+
+// Privacy dialog
+const dlg = $("#privacy");
+$$("[data-privacy]").forEach(b => b.addEventListener("click", e => { e.preventDefault(); dlg.showModal(); }));
+$("#closePrivacy").addEventListener("click", () => dlg.close());
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+
+// Calculator
+const calc = { amount: 50000, term: 12, rate: 16.9 };
+const amountEl = $("#amount");
+function pressGroup(group, btn){ $$(".chip", group).forEach(c => c.setAttribute("aria-pressed", c === btn)); }
+function updateCalc(){
+  const P = calc.amount, n = calc.term, r = calc.rate / 100 / 12;
+  const m = P * r / (1 - Math.pow(1 + r, -n));
+  const total = m * n;
+  $("#amountOut").textContent = gbp(P);
+  $("#monthly").textContent = gbp(m);
+  $("#total").textContent = gbp(total);
+  $("#cost").textContent = gbp(total - P);
+  $("#rateOut").textContent = calc.rate + "%";
+  $("#splitBar").style.width = (P / total * 100) + "%";
+  amountEl.style.setProperty("--fill", ((P - 5000) / (500000 - 5000) * 100) + "%");
+}
+amountEl.addEventListener("input", e => { calc.amount = +e.target.value; updateCalc(); });
+$("#terms").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; calc.term = +b.dataset.term; pressGroup(e.currentTarget, b); updateCalc(); });
+$("#credit").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; calc.rate = +b.dataset.rate; pressGroup(e.currentTarget, b); updateCalc(); });
+updateCalc();
+
+function pickAmountBand(v){
+  const bands = [[25000,"£5,000 to £25,000"],[50000,"£25,000 to £50,000"],[100000,"£50,000 to £100,000"],[250000,"£100,000 to £250,000"],[Infinity,"£250,000 to £500,000"]];
+  return bands.find(([max]) => v <= max)[1];
+}
+$("#useQuote").addEventListener("click", () => {
+  $("#need").value = pickAmountBand(calc.amount);
+  const t = $("#terms [aria-pressed=true]").textContent;
+  $("#msg").value = `Looking for around ${gbp(calc.amount)} over ${t}.`;
+});
+$$("[data-product]").forEach(b => b.addEventListener("click", () => { $("#msg").value = `Interested in: ${b.dataset.product}.`; }));
+
+// Sectors
+const SECTORS = {
+  "Construction": { blurb: "Materials up front, stage payments months later. Funding keeps jobs moving while you wait on the main contractor.", uses: ["Buy materials for a new contract", "Cover retentions and late stage payments", "Pay subcontractors and CIS on time", "Hire or buy plant and tools"] },
+  "Haulage": { blurb: "Fuel, tolls and wages go out weekly, but customers pay on 60 to 90 days. Funding closes that gap.", uses: ["Fuel and running costs on long payment terms", "Deposits on new or used vehicles", "Repairs that keep a truck off the road", "Taking on a new contract or route"] },
+  "Recruitment": { blurb: "You pay temps every week, but clients pay you monthly. The faster you grow, the bigger that gap gets.", uses: ["Weekly temp payroll", "Taking on a large new client", "Opening a new branch or desk", "Bridging slow-paying clients"] },
+  "Wholesale": { blurb: "Bulk buying gets you better prices, but ties up cash. Funding lets you take the deal when it comes.", uses: ["Bulk stock at a discount", "Seasonal stock ahead of peak", "Import duties and shipping", "Warehouse and logistics costs"] },
+  "Dental & clinics": { blurb: "Practices are steady earners, which lenders like. Funding helps you invest without draining reserves.", uses: ["New chairs, scanners and equipment", "Refitting or expanding the practice", "Covering cash flow during a refit", "Practice purchase or partner buy-in"] },
+  "Hospitality": { blurb: "Seasonal swings are part of the trade. A shorter loan can get you through the quiet months.", uses: ["Refurbishment before peak season", "Kitchen equipment repairs", "Stock and staffing for busy months", "Getting through quiet months"] },
+  "Retail & e-commerce": { blurb: "Stock is your biggest cost. Funding lets you buy ahead of demand and keep shelves full.", uses: ["Stock for peak trading", "Marketing and ad spend", "New shop fit-out", "Platform or website upgrades"] },
+  "Something else": { blurb: "We work with limited companies in almost every sector. If you trade and have business bank statements, we can look at it.", uses: ["Working capital and cash flow", "Paying an HMRC or VAT bill", "Equipment and expansion", "Refinancing expensive debt"] }
+};
+const picks = $("#sectorPicks"), card = $("#sectorCard");
+function showSector(name, btn){
+  $$(".chip", picks).forEach(c => c.setAttribute("aria-pressed", c === btn));
+  const s = SECTORS[name];
+  card.innerHTML = `<h3>${name}</h3><p>${s.blurb}</p><ul>${s.uses.map(u => `<li><svg aria-hidden="true"><use href="#i-check"/></svg>${u}</li>`).join("")}</ul><a class="btn btn-gold" style="margin-top:28px" href="#contact">Talk to us about ${name.toLowerCase() === "something else" ? "your business" : name.toLowerCase()} funding</a>`;
+  card.querySelector("a").addEventListener("click", () => { $("#msg").value = `Industry: ${name}.`; });
+}
+Object.keys(SECTORS).forEach((name, i) => {
+  const b = document.createElement("button");
+  b.className = "chip"; b.type = "button"; b.textContent = name; b.setAttribute("aria-pressed", "false");
+  b.addEventListener("click", () => showSector(name, b));
+  picks.appendChild(b);
+  if (i === 0) showSector(name, b);
+});
+
+// Eligibility quiz
+const QUESTIONS = [
+  { q: "What type of business do you run?", a: [["Limited company", 2], ["LLP or other incorporated business", 2], ["Sole trader or partnership", "stop"]] },
+  { q: "How long has the business been trading?", a: [["Less than 6 months", 0], ["6 to 12 months", 1], ["1 to 2 years", 2], ["Over 2 years", 3]] },
+  { q: "Roughly what is your monthly turnover?", a: [["Under £5,000", 0], ["£5,000 to £15,000", 1], ["£15,000 to £50,000", 2], ["Over £50,000", 3]] },
+  { q: "How would you describe your credit history?", a: [["Good, no problems", 2], ["A few late payments", 1], ["CCJs or defaults", 0], ["Not sure", 1]] }
+];
+const quiz = $("#quiz");
+let step = 0, answers = [];
+function renderQ(){
+  const Q = QUESTIONS[step];
+  quiz.innerHTML = `<div class="progress" aria-hidden="true"><span style="width:${step / QUESTIONS.length * 100}%"></span></div>
+    <div class="q-count">Question ${step + 1} of ${QUESTIONS.length}</div>
+    <div class="q-title" id="qt" tabindex="-1">${Q.q}</div>
+    <div class="answers" role="group" aria-labelledby="qt">${Q.a.map((x, i) => `<button class="answer" type="button" data-i="${i}">${x[0]}</button>`).join("")}</div>
+    ${step ? '<button class="quiz-back" type="button">Back to previous question</button>' : ""}`;
+  $$(".answer", quiz).forEach(b => b.addEventListener("click", () => {
+    const pick = Q.a[+b.dataset.i];
+    answers[step] = pick;
+    if (pick[1] === "stop") return verdict("no");
+    step++;
+    step < QUESTIONS.length ? renderQ() : verdict();
+  }));
+  const back = $(".quiz-back", quiz);
+  if (back) back.addEventListener("click", () => { step--; renderQ(); });
+  if (answers.length) $("#qt").focus();
+}
+function verdict(force){
+  let kind = force;
+  if (!kind){
+    const score = answers.reduce((s, a) => s + a[1], 0);
+    const tooNew = answers[1][1] === 0, tooSmall = answers[2][1] === 0;
+    kind = (tooNew || tooSmall) ? "maybe" : score >= 7 ? "good" : "maybe";
+  }
+  const copy = {
+    good: ["Strong match", "Your business looks like a good fit", "Based on your answers, several lenders on our panel would usually consider an application like yours. Request a callback and we'll confirm your options."],
+    maybe: ["Worth a conversation", "You may still have options", "Some lenders will be cautious, but there are specialist lenders who work with businesses in your position. A quick call will tell you where you stand."],
+    no: ["Not a fit right now", "We only work with incorporated businesses", "Lending to sole traders and partnerships is regulated differently, so we can't help with it. If you're thinking of incorporating, we'd be glad to talk once you've set up your limited company."]
+  }[kind];
+  quiz.innerHTML = `<div class="progress" aria-hidden="true"><span style="width:100%"></span></div>
+    <div class="verdict"><span class="badge ${kind}">${copy[0]}</span><h3 id="vt" tabindex="-1">${copy[1]}</h3><p>${copy[2]}</p>
+    ${kind !== "no" ? '<a class="btn btn-gold" href="#contact" id="toForm">Request my callback</a>' : ""}
+    <div><button class="quiz-back" type="button" id="restart">Start again</button></div></div>`;
+  $("#vt").focus();
+  $("#restart").addEventListener("click", () => { step = 0; answers = []; renderQ(); $("#qt").focus(); });
+  const to = $("#toForm");
+  if (to) to.addEventListener("click", () => {
+    const map = { "Less than 6 months": "Less than 6 months", "6 to 12 months": "6 to 12 months", "1 to 2 years": "1 to 2 years", "Over 2 years": "Over 2 years" };
+    $("#trading").value = map[answers[1][0]] || "";
+    $("#msg").value = `${answers[0][0]}. Monthly turnover ${answers[2][0]}. Credit: ${answers[3][0]}.`;
+  });
+}
+renderQ();
+
+// Callback form
+const form = $("#callback");
+const rules = {
+  name: v => v.trim().length > 1,
+  company: v => v.trim().length > 1,
+  phone: v => /^(\+44\s?7\d{3}|\(?07\d{3}\)?|\+44\s?\d{2,4}|0\d{2,4})\s?\d{3,4}\s?\d{3,4}$/.test(v.replace(/[\s-]/g, " ").trim()) || v.replace(/\D/g, "").length >= 10,
+  email: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()),
+  need: v => !!v, trading: v => !!v
+};
+function validate(id){
+  const el = $("#" + id), wrap = el.closest(".f");
+  const ok = id === "consent" ? el.checked : rules[id](el.value);
+  wrap.classList.toggle("invalid", !ok);
+  el.setAttribute("aria-invalid", !ok);
+  return ok;
+}
+const ids = ["name", "company", "phone", "email", "need", "trading", "consent"];
+ids.forEach(id => $("#" + id).addEventListener("blur", () => $("#" + id).closest(".f").classList.contains("invalid") && validate(id)));
+ids.forEach(id => $("#" + id).addEventListener("change", () => $("#" + id).closest(".f").classList.contains("invalid") && validate(id)));
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  if (form.website.value) return;
+  const bad = ids.filter(id => !validate(id));
+  if (bad.length) { $("#" + bad[0]).focus(); return; }
+  const d = Object.fromEntries(new FormData(form));
+  const btn = $("button[type=submit]", form);
+  btn.disabled = true; btn.textContent = "Sending…";
+  let sentByEmail = false;
+  if (SITE.formEndpoint){
+    try {
+      const r = await fetch(SITE.formEndpoint, { method: "POST", headers: { Accept: "application/json", "Content-Type": "application/json" }, body: JSON.stringify(d) });
+      sentByEmail = r.ok;
+    } catch (_) {}
+  }
+  if (!sentByEmail){
+    const text = `Callback request\nName: ${d.name}\nCompany: ${d.company}\nPhone: ${d.phone}\nEmail: ${d.email}\nAmount: ${d.amount}\nTrading: ${d.trading}${d.message ? "\nNotes: " + d.message : ""}`;
+    window.open(waLink(text), "_blank", "noopener");
+  }
+  form.innerHTML = `<div class="form-done" role="status"><svg aria-hidden="true"><use href="#i-check"/></svg><h3>Callback requested</h3><p>${sentByEmail ? "Thanks, " + d.name.split(" ")[0] + ". A case manager will call you on " + d.phone + " within 24 hours on working days." : "WhatsApp has opened with your details filled in. Press send and a case manager will call you within 24 hours on working days."}</p></div>`;
+});
+</script>
+</body>
 </html>
