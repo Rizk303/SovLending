@@ -102,9 +102,6 @@ header.nav .wrap{display:flex;align-items:center;justify-content:space-between;m
   background:
     linear-gradient(90deg,rgba(1,48,36,.7) 0%,rgba(1,48,36,.45) 40%,rgba(1,48,36,.1) 75%,rgba(1,48,36,.25) 100%),
     linear-gradient(0deg,rgba(1,48,36,.6) 0%,rgba(1,48,36,0) 30%)}
-.motion-toggle{position:absolute;left:24px;bottom:20px;z-index:2;display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.35);color:var(--white);border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:8px 14px;font:500 .85rem var(--body);cursor:pointer;backdrop-filter:blur(6px)}
-.motion-toggle:hover{background:rgba(0,0,0,.55)}
-.motion-toggle svg{width:14px;height:14px}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative;z-index:1}
 .hero h1{max-width:13ch}
 .hero .lede{font-size:1.2rem;color:#D3E2D9;margin:24px 0 32px;max-width:46ch}
@@ -382,9 +379,6 @@ dialog::backdrop{background:rgba(10,20,15,.6)}
     <canvas id="heroCanvas"></canvas>
   </div>
   <div class="hero-shade" aria-hidden="true"></div>
-  <button class="motion-toggle" type="button" id="motionToggle" aria-pressed="false">
-    <svg viewBox="0 0 14 14" aria-hidden="true"><path fill="currentColor" d="M3 2h3v10H3zM8 2h3v10H8z"/></svg><span>Pause background</span>
-  </button>
   <div class="wrap">
     <div>
       <h1 id="hero-title">Business funding, even when the bank said no.</h1>
@@ -675,7 +669,7 @@ reg ? $("#regLine").textContent = reg : $("#regLine").remove();
 // Hero moving background
 (() => {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const canvas = $("#heroCanvas"), toggle = $("#motionToggle");
+  const canvas = $("#heroCanvas");
   const ctx = canvas.getContext("2d");
   let paused = reduce, raf = 0, t = 0;
 
@@ -712,15 +706,6 @@ reg ? $("#regLine").textContent = reg : $("#regLine").remove();
   addEventListener("resize", () => { size(); if (paused) draw(); });
   size(); startCanvas();
 
-  function setPaused(p){
-    paused = p;
-    toggle.setAttribute("aria-pressed", p);
-    toggle.querySelector("span").textContent = p ? "Play background" : "Pause background";
-    toggle.querySelector("svg").innerHTML = p ? '<path fill="currentColor" d="M3 1.5l9 5.5-9 5.5z"/>' : '<path fill="currentColor" d="M3 2h3v10H3zM8 2h3v10H8z"/>';
-    startCanvas();
-  }
-  toggle.addEventListener("click", () => setPaused(!paused));
-  if (reduce) setPaused(true);
   // Save battery: stop when the hero is off screen
   new IntersectionObserver(([e]) => {
     if (paused) return;
