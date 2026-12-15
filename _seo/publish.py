@@ -41,6 +41,12 @@ BANNED = [
 
 esc = lambda s: html.escape(s, quote=True)
 
+CALLBACK_SECTION = """<section class="cbbox" id="callback" aria-labelledby="cb-title">
+  <div class="cb-copy"><h2 id="cb-title">Request a free callback</h2><p>Tell us roughly what you need and a case manager will call you back to talk through your options. Prefer to check first? Try the <a href="/#check" style="color:#A7EC4F;font-weight:600">60-second eligibility check</a>.</p><ul class="cb-points"><li>Free, no-obligation assessment</li><li>Won't affect your credit score</li><li>Callback within 24 hours on working days</li></ul></div>
+  <div class="cbform"></div>
+  <noscript><p><a href="/#contact" style="color:#A7EC4F">Request a callback on our homepage</a> or call 07354 007264.</p></noscript>
+</section>"""
+
 
 def read(p):
     with open(p, encoding="utf-8") as f:
@@ -98,6 +104,7 @@ def head(title, desc, canonical, extra_ld, fav, robots="index,follow"):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/callback.css">
 {lds}
 </head>
 <body>
@@ -105,7 +112,7 @@ def head(title, desc, canonical, extra_ld, fav, robots="index,follow"):
 """
 
 
-def chrome_top(sprite):
+def chrome_top(sprite, cta_href="#callback"):
     return f"""{sprite}
 <div class="topbar"><div class="wrap"><span class="hours">Open Monday to Saturday, 9am to 5pm</span><div class="links"><a href="tel:+447354007264">07354 007264</a><a href="#" data-wa>WhatsApp us</a></div></div></div>
 <header class="nav">
@@ -117,7 +124,7 @@ def chrome_top(sprite):
       <li><a href="/#calculator">Calculator</a></li>
       <li><a href="/guides/">Guides</a></li>
       <li><a href="/#faq">FAQs</a></li>
-      <li><a class="btn btn-gold" href="/#contact">Request a callback</a></li>
+      <li><a class="btn btn-gold" href="{cta_href}">Request a callback</a></li>
     </ul>
   </div>
 </header>
@@ -141,7 +148,7 @@ def chrome_bottom(rows):
       </div>
       <div>
         <h3>Contact</h3>
-        <ul><li><a href="tel:+447354007264">07354 007264</a></li><li><a href="#" data-wa>WhatsApp</a></li><li><a href="/#contact">Request a callback</a></li><li><a href="/#check">Check if you qualify</a></li><li>Monday to Saturday, 9am to 5pm</li></ul>
+        <ul><li><a href="tel:+447354007264">07354 007264</a></li><li><a href="#" data-wa>WhatsApp</a></li><li><a href="/#contact">Request a callback</a></li><li><a href="/#check">Check if you qualify</a></li><li>Monday to Saturday, 9am to 5pm</li><li><a href="/privacy/">Privacy notice</a></li></ul>
       </div>
     </div>
     <div class="legal">
@@ -157,6 +164,7 @@ def chrome_bottom(rows):
   <a href="#" data-wa><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
   <a href="/#contact"><svg aria-hidden="true"><use href="#i-calc"/></svg>Callback</a>
 </nav>
+<script src="/assets/callback.js" defer></script>
 <script>
 document.querySelectorAll("[data-wa]").forEach(a=>{{a.href="https://wa.me/447354007264?text="+encodeURIComponent("Hi Sovereign Lending, I'd like to talk about funding for my business.");a.target="_blank";a.rel="noopener";}});
 document.getElementById("yr").textContent=new Date().getFullYear();
@@ -202,7 +210,7 @@ def render_page(spec, rows, sprite, fav):
     related = "".join(f'<li><a href="/{r["section"]}/{r["slug"]}/">{esc(r["h1"])}</a></li>' for r in chosen[:5])
     related_card = f'<div class="side-card"><h2>Read next</h2><ul>{related}</ul></div>' if related else ""
 
-    cta = """<div class="cta"><h2>See if your business could qualify</h2><p>Answer four quick questions for an instant indication, or ask for a free callback from a case manager. It won't affect your credit score.</p><div class="row"><a class="btn btn-gold" href="/#check">Check if you qualify</a><a class="btn btn-ghost" href="/#contact">Request a callback</a></div></div>"""
+    cta = CALLBACK_SECTION
 
     return head(f'{spec["title"]} | Sovereign Lending', spec["description"], url, ld, fav) + chrome_top(sprite) + f"""
 <main id="main">
@@ -221,7 +229,7 @@ def render_page(spec, rows, sprite, fav):
     {src_html}
   </article>
   <aside class="side">
-    <div class="side-card dark"><h2>Need funding?</h2><p>Unsecured loans from £5,000 to £500,000 for UK limited companies. Free, no-obligation assessment.</p><a class="btn btn-gold" href="/#contact">Get a free assessment</a></div>
+    <div class="side-card dark"><h2>Need funding?</h2><p>Unsecured loans from £5,000 to £500,000 for UK limited companies. Free, no-obligation assessment.</p><a class="btn btn-gold" href="#callback">Request a callback</a></div>
     {related_card}
   </aside>
 </div>
@@ -250,16 +258,59 @@ def render_hub(sec, rows, sprite, fav):
 <div class="wrap hub">
   {body}
   {other_link}
+  {CALLBACK_SECTION}
 </div>
+</main>
+""" + chrome_bottom(rows)
+
+
+SPEC_DIR = os.path.join(ROOT, "_seo", "specs")
+
+
+def save_spec(spec):
+    write(os.path.join(SPEC_DIR, spec["slug"] + ".json"), json.dumps(spec, ensure_ascii=False, indent=1))
+
+
+PRIVACY_BODY = """<p>Sovereign Lending Ltd is the data controller for the personal information you give us through this website.</p>
+    <h2>What we collect</h2>
+    <p>Your name, company name, phone number, email address and the details you share about your funding needs.</p>
+    <h2>Why we use it</h2>
+    <p>To respond to your enquiry, assess which lenders may suit your business and, with your agreement, pass your details to those lenders. Our lawful basis is your consent and our legitimate interest in responding to business enquiries.</p>
+    <h2>Who we share it with</h2>
+    <p>Only lenders and finance partners relevant to your application, and service providers who help us run our business. We never sell your data.</p>
+    <h2>How long we keep it</h2>
+    <p>Enquiries that don't go ahead are deleted after 12 months. Records of completed applications are kept as long as the law requires.</p>
+    <h2>Your rights</h2>
+    <p>You can ask to see, correct or delete your information, or withdraw consent, by emailing <a href="mailto:info@sovereignnetwork.co.uk">info@sovereignnetwork.co.uk</a>. You can also complain to the Information Commissioner's Office at ico.org.uk.</p>"""
+
+
+def render_privacy(rows, sprite, fav):
+    url = f"{SITE}/privacy/"
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy notice | Sovereign Lending", "url": url}]
+    return head("Privacy notice | Sovereign Lending", "How Sovereign Lending Ltd collects, uses and protects the details you give us when you ask about business funding.", url, ld, fav) + chrome_top(sprite, "/#contact") + f"""
+<main id="main">
+<section class="page-head"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav>
+  <h1>Privacy notice</h1>
+</div></section>
+<div class="wrap layout"><article class="prose">{PRIVACY_BODY}</article></div>
 </main>
 """ + chrome_bottom(rows)
 
 
 def rebuild(rows, sprite, fav):
     today = datetime.date.today().isoformat()
+    for r in rows:
+        sp = os.path.join(SPEC_DIR, r["slug"] + ".json")
+        if os.path.exists(sp):
+            spec = json.loads(read(sp))
+            spec["faqs"] = [tuple(x) for x in spec.get("faqs", [])]
+            spec["sources"] = [tuple(x) for x in spec.get("sources", [])]
+            write(os.path.join(ROOT, spec["section"], spec["slug"], "index.html"), render_page(spec, rows, sprite, fav))
+    write(os.path.join(ROOT, "privacy", "index.html"), render_privacy(rows, sprite, fav))
     for sec in SECTIONS:
         write(os.path.join(ROOT, sec, "index.html"), render_hub(sec, rows, sprite, fav))
-    urls = [(SITE + "/", today, "1.0")]
+    urls = [(SITE + "/", today, "1.0"), (SITE + "/privacy/", today, "0.2")]
     for sec in SECTIONS:
         if any(r["section"] == sec for r in rows):
             urls.append((f"{SITE}/{sec}/", max(r["date"] for r in rows if r["section"] == sec), "0.6"))
@@ -328,6 +379,8 @@ def main():
         os.remove(out); rows.pop(); rebuild(rows, sprite, fav)
         print("NOT PUBLISHED, broken internal links: " + ", ".join(sorted(set(bad)))); sys.exit(3)
     save_rows(rows)
+    save_spec(spec)
+    rebuild(rows, sprite, fav)
     print(f"Published {SITE}/{spec['section']}/{spec['slug']}/")
 
 

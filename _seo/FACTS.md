@@ -37,7 +37,7 @@ If a page would need a fact that isn't here (rates, fees, approval times, lender
 - UK English, £, UK terms (HMRC, VAT, Companies House, CCJ, director, limited company).
 - Write for a busy, possibly stressed director reading on a phone: short paragraphs, plain words, no hype.
 - Give the honest, useful answer first, including free or non-loan options (e.g. HMRC Time to Pay, talking to suppliers, an accountant). Then explain when an unsecured loan can help, and its downsides (cost, personal guarantee, repayments).
-- Mention Sovereign Lending naturally, at most 3-4 times. The template already adds the call-to-action, FAQ, sources and related links.
+- Mention Sovereign Lending naturally, at most 3-4 times. The template already adds the FAQ, sources, related links and a callback form at the end (#callback), and /assets/callback.js automatically places a second callback box part-way through the article and shows a callback bar. Don't add your own forms or buttons; to point readers at the form, link to #callback.
 - Check every factual claim (HMRC rules, deadlines, penalties, interest, legal processes) on an official or reputable source the same day, and list it in `sources`.
 - Link to 2-4 existing pages on this site where relevant (homepage anchors: /#check eligibility check, /#calculator calculator, /#contact callback form, /#how how it works, /#faq FAQs; plus pages in published.csv).
 - 600-1,200 words of real content. If a topic can't support a solid, accurate page, pick another topic.

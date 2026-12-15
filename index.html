@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/callback.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -495,6 +496,16 @@ dialog::backdrop{background:rgba(10,20,15,.6)}
   </div>
 </section>
 
+<!-- QUICK CALLBACK -->
+<section class="quickcb" aria-labelledby="qcb-title" style="padding:0">
+  <div class="wrap">
+    <div class="cbbox" style="margin:72px 0 0">
+      <div class="cb-copy"><h2 id="qcb-title">Get a free callback</h2><p>Leave your name and number and a case manager will call you back to talk through what your business could borrow. It takes 30 seconds.</p><ul class="cb-points"><li>Free, no-obligation assessment</li><li>Won't affect your credit score</li><li>One case manager from first call to funds</li></ul></div>
+      <div class="cbform"></div>
+    </div>
+  </div>
+</section>
+
 <!-- HOW IT WORKS -->
 <section id="how" aria-labelledby="how-title">
   <div class="wrap">
@@ -824,10 +835,12 @@ function verdict(force){
   }[kind];
   quiz.innerHTML = `<div class="progress" aria-hidden="true"><span style="width:100%"></span></div>
     <div class="verdict"><span class="badge ${kind}">${copy[0]}</span><h3 id="vt" tabindex="-1">${copy[1]}</h3><p>${copy[2]}</p>
-    ${kind !== "no" ? '<a class="btn btn-gold" href="#contact" id="toForm">Request my callback</a>' : ""}
+    ${kind !== "no" ? '<div class="cbform" id="quizCb" style="margin-top:22px"></div>' : ""}
     <div><button class="quiz-back" type="button" id="restart">Start again</button></div></div>`;
   $("#vt").focus();
   $("#restart").addEventListener("click", () => { step = 0; answers = []; renderQ(); $("#qt").focus(); });
+  const qcb = $("#quizCb");
+  if (qcb && window.SLCallback) SLCallback.mount(qcb, `Eligibility check: ${copy[0]}. ${answers.map(a => a[0]).join("; ")}`);
   const to = $("#toForm");
   if (to) to.addEventListener("click", () => {
     const map = { "Less than 6 months": "Less than 6 months", "6 to 12 months": "6 to 12 months", "1 to 2 years": "1 to 2 years", "Over 2 years": "Over 2 years" };
@@ -875,8 +888,10 @@ form.addEventListener("submit", async e => {
     const text = `Callback request\nName: ${d.name}\nCompany: ${d.company}\nPhone: ${d.phone}\nEmail: ${d.email}\nAmount: ${d.amount}\nTrading: ${d.trading}${d.message ? "\nNotes: " + d.message : ""}`;
     window.open(waLink(text), "_blank", "noopener");
   }
+  document.dispatchEvent(new Event("sl:requested"));
   form.innerHTML = `<div class="form-done" role="status"><svg aria-hidden="true"><use href="#i-check"/></svg><h3>Callback requested</h3><p>${sentByEmail ? "Thanks, " + d.name.split(" ")[0] + ". A case manager will call you on " + d.phone + " within 24 hours on working days." : "WhatsApp has opened with your details filled in. Press send and a case manager will call you within 24 hours on working days."}</p></div>`;
 });
 </script>
+<script src="/assets/callback.js"></script>
 </body>
 </html>
