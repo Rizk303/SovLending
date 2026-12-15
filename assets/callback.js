@@ -110,4 +110,24 @@ if (!store.get("sl_requested") && !store.get("sl_bar_closed")) {
 
 // The homepage's full form tells us when it has been sent, so the bar stops showing
 document.addEventListener("sl:requested", () => { store.set("sl_requested", "1"); document.querySelector(".cbbar")?.remove(); });
+
+// 4. Floating WhatsApp button: opens WhatsApp (the app on phones, WhatsApp on a computer) with a message ready to send
+(() => {
+  const h1 = document.querySelector("main h1");
+  const onGuide = /^\/(guides|industries)\/.+/.test(location.pathname) && h1;
+  const text = "Hi Sovereign Lending, I'd like to talk about funding for my business." + (onGuide ? ` (I was reading: ${h1.textContent.trim()})` : "");
+  const a = document.createElement("a");
+  a.className = "wafab";
+  a.href = "https://wa.me/447354007264?text=" + encodeURIComponent(text);
+  a.target = "_blank"; a.rel = "noopener";
+  a.setAttribute("aria-label", "Message us on WhatsApp");
+  a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 000-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.7-1.2 2.1 2.1 0 00.2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg><span class="wafab-tip">Chat on WhatsApp</span>';
+  document.body.appendChild(a);
+  // move up out of the way while the callback bar is showing
+  const bar = document.querySelector(".cbbar");
+  if (bar) new MutationObserver(() => a.classList.toggle("lift", bar.isConnected && bar.classList.contains("on") && !bar.classList.contains("off")))
+    .observe(bar, { attributes: true, attributeFilter: ["class"] });
+  // every WhatsApp link on the page carries the same message
+  document.querySelectorAll("a[data-wa]").forEach(l => { l.href = a.href; });
+})();
 })();
