@@ -1,0 +1,66 @@
+{
+ "section": "guides",
+ "slug": "lending-money-to-your-own-limited-company",
+ "title": "Lending Money to Your Own Limited Company: UK Guide",
+ "h1": "Lending money to your own limited company: how it works",
+ "keyword": "lending money to a limited company uk",
+ "description": "Thinking of lending your own money to your limited company? How a director's loan works, the tax on interest, the risks, and when a business loan fits better.",
+ "lede": "Putting your own savings into the company is often the quickest way to cover a gap. It's simple to do, but there are records to keep, tax rules on interest and a real risk if the business fails.",
+ "answer_html": "<p><strong>Yes, you can lend your own money to your limited company.</strong> The company doesn't pay Corporation Tax on money you lend it, and you record the loan in your director's loan account. You can charge interest, but the company must take off basic rate Income Tax at 20% and report it to HMRC quarterly on form CT61. The main risk: if the company fails, you're usually just another unsecured creditor.</p>",
+ "body_html": "\n<h2>How a director's loan to the company works</h2>\n<p>When you put your own money into the company, and it isn't buying shares, it's a loan. GOV.UK describes a director's loan account as a record of the money that moves between you and the company. You must legally keep records of all the money you pay in or take out.</p>\n<p>The basics:</p>\n<ul>\n<li><strong>No Corporation Tax on the money itself.</strong> GOV.UK says your company does not pay Corporation Tax on money you lend it.</li>\n<li><strong>It shows on the balance sheet.</strong> The company's accounts must show what it owes you.</li>\n<li><strong>Getting it back is a loan repayment.</strong> It isn't a salary or a dividend, as long as it's your own money coming back to you.</li>\n</ul>\n<p>It's sensible to put the terms in writing, even if you're the only director: how much, whether interest is charged, and when and how it will be repaid. If there are other directors or shareholders, record the agreement in a board minute so nobody is surprised later. GOV.UK suggests getting proper advice before you lend money to the company or borrow from it, so speak to your accountant before you transfer anything.</p>\n\n<h2>Should you charge the company interest?</h2>\n<p>You can, and some directors do. GOV.UK says any interest you charge counts as both a business expense for the company and personal income for you. That has knock-on effects:</p>\n<ol>\n<li>The company pays you the interest <strong>less Income Tax at the basic rate of 20%</strong>.</li>\n<li>It reports and pays that tax to HMRC <strong>every quarter on form CT61</strong>.</li>\n<li>You report the interest on your personal <strong>Self Assessment</strong> tax return.</li>\n</ol>\n<p>Whether charging interest is worth the extra paperwork depends on your own tax position and the amounts involved. That's a question for your accountant, not a rule of thumb. Many directors lend interest-free simply to keep things simple.</p>\n\n<h2>The risk most directors overlook</h2>\n<p>Lending to your own company feels safe because you control it. But the money now belongs to the company, and if it runs into serious trouble you may not get it back.</p>\n<p>Insolvency practitioners writing for <em>The Gazette</em> explain that, unless your loan is secured by a charge over the company's assets, it's treated like any other unsecured creditor's claim. In a liquidation, unsecured creditors are paid after secured lenders, the costs of the liquidation and preferential creditors. Since 1 December 2020, preferential creditors include HMRC for PAYE and VAT. Unsecured creditors often get little or nothing.</p>\n<p>Two more things to watch:</p>\n<ul>\n<li><strong>Doubling up your risk.</strong> If you've also signed a personal guarantee for a company loan, a failure could cost you your savings and whatever the guarantee covers. Our guide to <a href=\"/guides/personal-guarantee-business-loan/\">personal guarantees on business loans</a> explains how those work.</li>\n<li><strong>Repaying yourself when the company is struggling.</strong> Paying yourself back ahead of other creditors when the company can't pay its debts can cause problems later. If you're in that position, talk to a licensed insolvency practitioner first.</li>\n</ul>\n\n<h2>Loan or shares?</h2>\n<p>Instead of lending, you could buy more shares in the company. GOV.UK's director information hub describes equity finance as raising money by selling shares, and notes that it doesn't always mean giving up control.</p>\n<table>\n<thead><tr><th></th><th>Director's loan</th><th>Buying more shares</th></tr></thead>\n<tbody>\n<tr><td>Getting money back</td><td>Repaid on the terms you agree</td><td>Usually through dividends or selling shares later</td></tr>\n<tr><td>Income</td><td>Optional interest, taxed as described above</td><td>Dividends, if the company has profits to pay them</td></tr>\n<tr><td>If the company fails</td><td>Unsecured creditor, unless secured</td><td>Shareholders are paid last</td></tr>\n</tbody>\n</table>\n<p>For short-term cash flow, a loan is usually simpler because the money can come back out once the gap closes. Your accountant can tell you which suits your situation.</p>\n\n<h2>When a business loan may make more sense</h2>\n<p>Your own savings aren't always the best source of cash. A business loan may be worth looking at if:</p>\n<ul>\n<li><strong>The gap is bigger than you can safely cover.</strong> Emptying your personal savings leaves you with no buffer at home.</li>\n<li><strong>You'd rather spread the cost.</strong> Fixed monthly repayments make the cost predictable and keep your own money separate from the company's.</li>\n<li><strong>The money is for growth.</strong> If the funding pays for itself over time, it can make sense for the company to borrow it rather than you.</li>\n</ul>\n<p>The downsides are real. Borrowing costs money, the repayments come out every month whatever trading is like, and most lenders ask directors for a personal guarantee on an unsecured loan. If the problem is a single tax bill, HMRC may agree a payment plan. See our guide to <a href=\"/guides/business-loan-to-pay-hmrc-bill/\">paying an HMRC bill</a> before you borrow.</p>\n<p>Many directors combine the two: a modest director's loan for an immediate gap, and a business loan for the larger or longer-term need. Use the <a href=\"/#calculator\">loan calculator</a> to see what monthly repayments might look like.</p>\n\n<h2>How Sovereign Lending can help</h2>\n<p>Sovereign Lending is a credit broker, not a lender. We arrange unsecured business loans from £5,000 to £500,000 over 3 months to 5 years for UK limited companies and other incorporated businesses. Lenders on our panel typically look for more than 6 months' trading and at least £5,000 a month in sales.</p>\n<p>The <a href=\"/#check\">eligibility check</a> takes about a minute and doesn't affect your credit file. If you'd rather talk it through, including whether you should be lending the company money at all, <a href=\"#callback\">request a callback</a>.</p>\n",
+ "faqs": [
+  [
+   "Do I pay tax when my company repays a loan I made to it?",
+   "Getting your own money back is a loan repayment, not salary or a dividend. Interest is different: GOV.UK says any interest the company pays you is personal income that you report on your Self Assessment return."
+  ],
+  [
+   "Does the company have to deduct tax from interest it pays me?",
+   "Yes. GOV.UK says the company must pay you the interest less Income Tax at the basic rate of 20%, and report and pay that tax to HMRC every quarter using form CT61."
+  ],
+  [
+   "Do I need a written loan agreement with my own company?",
+   "GOV.UK says you must keep records of all money you pay in or take out of the company. A short written agreement, and a board minute if there are other directors or shareholders, is a sensible way to record the terms."
+  ],
+  [
+   "What happens to my director's loan if the company goes bust?",
+   "Unless your loan is secured by a charge over the company's assets, it is usually treated like any other unsecured creditor's claim. Unsecured creditors are paid after secured and preferential creditors, so you may get little or nothing back."
+  ],
+  [
+   "Is a director's loan better than a business loan?",
+   "It depends on how much you need, how much you can afford to risk and how long the gap will last. Your own money avoids borrowing costs, but a business loan keeps your savings separate, though most lenders will ask for a personal guarantee."
+  ]
+ ],
+ "sources": [
+  [
+   "GOV.UK: Director's loans, if you lend your company money",
+   "https://www.gov.uk/directors-loans/you-lend-your-company-money"
+  ],
+  [
+   "GOV.UK: Director's loans",
+   "https://www.gov.uk/directors-loans"
+  ],
+  [
+   "GOV.UK: Director information hub, director's loans",
+   "https://www.gov.uk/guidance/director-information-hub-directors-loans"
+  ],
+  [
+   "GOV.UK: Director information hub, loans and funding",
+   "https://www.gov.uk/guidance/director-information-hub-loans-and-funding"
+  ],
+  [
+   "The Gazette: Who gets paid first when a company goes into liquidation?",
+   "https://www.thegazette.co.uk/insolvency/content/103900"
+  ],
+  [
+   "The Gazette: What is a director's loan account?",
+   "https://www.thegazette.co.uk/insolvency/content/103819"
+  ]
+ ],
+ "summary": "How lending your own money to your limited company works: records, the 20% tax on interest, the insolvency risk, and when a business loan fits better.",
+ "related": [
+  "/guides/personal-guarantee-business-loan/",
+  "/guides/business-loan-to-pay-hmrc-bill/",
+  "/guides/business-loan-to-pay-wages/"
+ ],
+ "date": "2026-12-23"
+}
