@@ -1,0 +1,66 @@
+{
+ "section": "guides",
+ "slug": "are-business-loan-repayments-tax-deductible",
+ "title": "Are Business Loan Repayments Tax Deductible? UK Guide",
+ "h1": "Are business loan repayments tax deductible for a limited company?",
+ "keyword": "are business loan repayments tax deductible",
+ "description": "Can your limited company claim business loan repayments against Corporation Tax? What's deductible (interest, fees), what isn't (the capital) and why.",
+ "summary": "What a limited company can claim against Corporation Tax on a business loan: interest and fees usually yes, the capital you repay no.",
+ "lede": "It's one of the most common questions directors ask before borrowing. The short version: part of what you pay can reduce your Corporation Tax bill, but not all of it. Here's how it works, in plain English.",
+ "answer_html": "<p><strong>Partly. For a limited company, the interest on a business loan, and costs such as arrangement fees, are normally deductible when working out taxable profits. Paying back the amount you borrowed (the capital) is not.</strong> That's because, for companies, HMRC's loan relationship rules broadly follow your accounts, and repaying capital just reduces a debt rather than being a cost. Your accountant can confirm how it applies to your company.</p>",
+ "body_html": "\n<h2>The two parts of every loan repayment</h2>\n<p>Each monthly repayment on a business loan is made up of two things:</p>\n<ul>\n  <li><strong>Capital:</strong> the part that pays back the money you borrowed.</li>\n  <li><strong>Interest:</strong> the lender's charge for lending it to you.</li>\n</ul>\n<p>Your loan statement or repayment schedule should show the split. Early in a loan, more of each payment tends to be interest; towards the end, most of it is capital. The split matters, because the two parts are treated very differently for tax.</p>\n\n<h2>Interest: normally deductible</h2>\n<p>For companies, borrowing is taxed under HMRC's <strong>loan relationship</strong> rules. HMRC's own guidance describes these as broadly a \"follow the accounts\" regime: the amounts that count for tax are the ones recognised in your company's accounts under normal accounting rules.</p>\n<p>Where a company borrows for the purposes of its trade, HMRC treats the interest as an expense of that trade, and it can be deducted when working out trading profits. HMRC's example is a restaurant that borrows to refit its premises: the interest counts as a trading cost.</p>\n<p>In practice this means interest on a loan used to pay suppliers, cover wages, buy stock, clear a tax bill or fund growth will usually reduce the company's taxable profit. If the money is used for something that isn't part of the trade, the interest can still be relieved, but under different \"non-trading\" rules, so tell your accountant what the funds were used for.</p>\n\n<h2>Fees and other loan costs: usually deductible too</h2>\n<p>HMRC's guidance says the loan relationship rules also cover expenses a company incurs for the purposes of its borrowing. The examples it gives include:</p>\n<ul>\n  <li>arrangement fees charged for setting up a loan</li>\n  <li>fees or commission paid for a loan guarantee</li>\n  <li>the costs of making interest payments</li>\n  <li>early repayment (redemption) penalties</li>\n</ul>\n<p>One detail catches people out: an arrangement fee on a longer loan is often <strong>spread over the life of the loan</strong> in the accounts rather than claimed all at once. HMRC says companies should follow normal accounting practice here, so the tax relief arrives in the same pattern as the cost appears in your accounts.</p>\n\n<h2>Capital: not deductible</h2>\n<p>Repaying the amount you borrowed is not a business expense. When you take out a loan, the cash coming in isn't income either: your company simply has more money and an equal debt. Paying it back reverses that. Your profit and loss account isn't affected, so there's nothing to deduct.</p>\n<p>That's why a £50,000 loan doesn't create £50,000 of tax relief, even though £50,000 eventually leaves the bank account. The relief is on the cost of borrowing, not the borrowing itself. Of course, if you spend the loan on things that are themselves allowable, such as wages or stock, those costs are deductible in their own right.</p>\n\n<h2>A simple way to think about it</h2>\n<table>\n  <thead><tr><th>Part of the loan</th><th>Usual tax treatment for a limited company</th></tr></thead>\n  <tbody>\n    <tr><td>Money received from the lender</td><td>Not taxable income</td></tr>\n    <tr><td>Capital repaid</td><td>Not deductible</td></tr>\n    <tr><td>Interest</td><td>Normally deductible (trading or non-trading rules)</td></tr>\n    <tr><td>Arrangement and similar fees</td><td>Normally deductible, often spread over the loan's life</td></tr>\n    <tr><td>Early repayment penalties</td><td>Normally deductible</td></tr>\n  </tbody>\n</table>\n\n<h2>Larger borrowers: the interest restriction</h2>\n<p>There is a limit, but it won't affect most small companies. The Corporate Interest Restriction only applies to companies or groups with <strong>net interest and financing costs of over £2 million in a 12-month period</strong>. Below that, there's no restriction return to file, though HMRC says you should keep records showing you're under the threshold.</p>\n\n<h2>Don't borrow just for the tax relief</h2>\n<p>Tax relief reduces the cost of a loan; it doesn't make it free. Relief on interest is worth the interest multiplied by your company's Corporation Tax rate, so the company still bears most of the cost itself. And if your company makes a loss, there may be no tax to save this year.</p>\n<p>So the starting question should always be whether the company needs the money and can comfortably afford the repayments. If the need is a tax bill, an HMRC Time to Pay arrangement may be cheaper than borrowing; our guide to <a href=\"/guides/business-loan-to-pay-hmrc-bill/\">using a business loan to pay an HMRC bill</a> compares the two. If you're thinking of putting your own money in instead, see <a href=\"/guides/lending-money-to-your-own-limited-company/\">lending money to your own limited company</a>.</p>\n\n<h2>Personal guarantees and your own tax</h2>\n<p>Most lenders ask directors to sign a personal guarantee for an unsecured business loan. The loan is still the company's: the company makes the repayments and claims the relief on interest and fees. If you ever had to pay under a guarantee yourself, the tax position is different and you'd need specific advice. Our guide to <a href=\"/guides/personal-guarantee-business-loan/\">personal guarantees on business loans</a> explains what you're signing.</p>\n\n<h2>When an unsecured loan might fit</h2>\n<p>If your company does need funding, an unsecured business loan gives you fixed monthly repayments over a set term, which makes the interest easy to track for your accounts. Sovereign Lending is a broker, not a lender: we introduce UK limited companies to lenders on our panel for unsecured loans from £5,000 to £500,000 over 3 months to 5 years.</p>\n<p>The downsides are real: an unsecured loan usually costs more than secured borrowing or an HMRC payment plan, and directors are normally asked for a personal guarantee. You can see rough repayments with our <a href=\"/#calculator\">loan calculator</a>, or use the <a href=\"/#check\">eligibility check</a>, which doesn't affect your credit file.</p>\n\n<div class=\"note\"><p><strong>This is general information, not tax advice.</strong> How these rules apply depends on your company's accounts and what the money is used for. Check with your accountant, or see HMRC's guidance linked below.</p></div>\n",
+ "faqs": [
+  [
+   "Can I claim the full loan repayment against Corporation Tax?",
+   "No. Only the cost of borrowing, mainly interest and fees such as arrangement fees, is normally deductible. The capital you repay is not, because repaying a loan reduces a debt rather than being an expense in your accounts."
+  ],
+  [
+   "Is business loan interest tax deductible for a limited company?",
+   "Normally, yes. For companies, interest is dealt with under HMRC's loan relationship rules. Where the loan is for the company's trade, the interest is treated as a trading expense and reduces taxable profits."
+  ],
+  [
+   "Are loan arrangement fees tax deductible?",
+   "Usually. HMRC's guidance lists arrangement fees among the costs covered by the loan relationship rules. On longer loans the fee is often spread over the life of the loan in the accounts, and the tax relief follows that pattern."
+  ],
+  [
+   "Is the money my company borrows taxable?",
+   "No. Loan money received isn't income. Your company has more cash but owes the same amount, so there is nothing to tax."
+  ],
+  [
+   "Does the interest restriction apply to small companies?",
+   "Rarely. The Corporate Interest Restriction only applies to companies or groups with net interest and financing costs of over £2 million in a 12-month period."
+  ]
+ ],
+ "sources": [
+  [
+   "HMRC Corporate Finance Manual CFM30170: how loan relationship amounts are computed",
+   "https://www.gov.uk/hmrc-internal-manuals/corporate-finance-manual/cfm30170"
+  ],
+  [
+   "HMRC Corporate Finance Manual CFM32020: trading credits and debits",
+   "https://www.gov.uk/hmrc-internal-manuals/corporate-finance-manual/cfm32020"
+  ],
+  [
+   "HMRC Corporate Finance Manual CFM32010: trading and non-trading debits",
+   "https://www.gov.uk/hmrc-internal-manuals/corporate-finance-manual/cfm32010"
+  ],
+  [
+   "HMRC Corporate Finance Manual CFM33060: loan relationship expenses",
+   "https://www.gov.uk/hmrc-internal-manuals/corporate-finance-manual/cfm33060"
+  ],
+  [
+   "GOV.UK: Capital v revenue expenditure toolkit, financial costs",
+   "https://www.gov.uk/guidance/capital-v-revenue-expenditure-toolkit/financial-costs"
+  ],
+  [
+   "GOV.UK: Restriction on Corporation Tax relief for interest deductions",
+   "https://www.gov.uk/guidance/restriction-on-corporation-tax-relief-for-interest-deductions"
+  ]
+ ],
+ "related": [
+  "/guides/business-loan-to-pay-hmrc-bill/",
+  "/guides/lending-money-to-your-own-limited-company/",
+  "/guides/personal-guarantee-business-loan/"
+ ],
+ "date": "2026-12-24"
+}
