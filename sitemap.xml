@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.sovereignlending.co.uk/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.sovereignlending.co.uk/privacy/</loc><lastmod>2026-12-24</lastmod><priority>0.2</priority></url>
+  <url><loc>https://www.sovereignlending.co.uk/</loc><lastmod>2026-12-25</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.sovereignlending.co.uk/privacy/</loc><lastmod>2026-12-25</lastmod><priority>0.2</priority></url>
   <url><loc>https://www.sovereignlending.co.uk/guides/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.sovereignlending.co.uk/industries/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.sovereignlending.co.uk/industries/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.sovereignlending.co.uk/guides/business-loan-to-pay-hmrc-bill/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.sovereignlending.co.uk/guides/business-loan-with-a-ccj/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.sovereignlending.co.uk/guides/business-loan-to-pay-wages/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
@@ -12,4 +12,5 @@
   <url><loc>https://www.sovereignlending.co.uk/guides/personal-guarantee-business-loan/</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.sovereignlending.co.uk/guides/lending-money-to-your-own-limited-company/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.sovereignlending.co.uk/guides/are-business-loan-repayments-tax-deductible/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.sovereignlending.co.uk/industries/unsecured-business-loans-for-construction-companies/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 </urlset>
